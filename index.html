@@ -1,0 +1,966 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:,">
+<title>NovaMobiles Gurdaspur — Phones, EMI, Exchange & Repair</title>
+<meta name="description" content="Demo mobile shop website for Gurdaspur: latest phones with live EMI prices, exchange estimator, accessories, second-hand phones and repair booking on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#05050f;--panel:#0e0e26;--panel2:#131332;--ink:#f2f4ff;--muted:#a7add6;--faint:#6f76a8;--cyan:#00e5ff;--violet:#8b5cf6;--pink:#ff4ecd;--lime:#a3ff5e;--amber:#ffc857;--line:rgba(0,229,255,.16);--line2:rgba(139,92,246,.35);--grad:linear-gradient(92deg,var(--cyan),var(--violet) 55%,var(--pink));--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.55;overflow-x:hidden;padding-bottom:92px}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(700px 420px at 85% -5%,rgba(139,92,246,.30),transparent 60%),radial-gradient(640px 420px at -10% 22%,rgba(0,229,255,.16),transparent 60%),radial-gradient(560px 380px at 110% 68%,rgba(255,78,205,.12),transparent 60%),linear-gradient(180deg,#070716,#05050f 40%,#08081c)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;background-image:linear-gradient(rgba(0,229,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(0,229,255,.045) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,#000,transparent 55%)}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.offerbar{background:linear-gradient(90deg,#062a3a,#1b0f3d 55%,#33002a);border-bottom:1px solid var(--line2);font-size:.86rem}
+.offerbar .wrap{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center;padding-top:9px;padding-bottom:9px;text-align:center}
+.offerbar b{color:var(--cyan)}
+.countdown{display:inline-flex;gap:5px;align-items:center;font-family:"JetBrains Mono",monospace;font-weight:800}
+.countdown span{background:rgba(0,229,255,.12);border:1px solid var(--line);border-radius:7px;padding:1px 7px;min-width:38px;text-align:center}
+.countdown small{color:var(--muted);font-weight:500}
+header{position:sticky;top:0;z-index:60;background:rgba(6,6,20,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:14px;padding:12px 18px}
+.logo{display:flex;align-items:center;gap:11px;min-height:44px}
+.logo-mark{width:42px;height:42px;border-radius:12px;background:var(--grad);display:grid;place-items:center;font-family:Orbitron,sans-serif;font-weight:900;font-size:1.15rem;color:#05050f;box-shadow:0 0 22px rgba(0,229,255,.45)}
+.logo b{font-family:Orbitron,sans-serif;font-size:1.02rem;letter-spacing:.04em;display:block;line-height:1.1}
+.logo small{color:var(--cyan);font-size:.68rem;letter-spacing:.28em;text-transform:uppercase}
+.navlinks{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.navlinks a{padding:10px 11px;border-radius:10px;color:var(--muted);font-size:.92rem;font-weight:600;min-height:40px;display:inline-flex;align-items:center}
+.navlinks a:hover{color:#fff;background:rgba(0,229,255,.09)}
+.callbtn{margin-left:6px;background:var(--grad);color:#05050f;font-weight:800;border-radius:12px;padding:11px 16px;min-height:44px;display:inline-flex;align-items:center;box-shadow:0 0 18px rgba(139,92,246,.5)}
+@media(max-width:860px){.navlinks{display:none}.callbtn{margin-left:auto}}
+.hero{padding:44px 18px 30px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line2);background:rgba(139,92,246,.12);border-radius:999px;padding:6px 14px;font-size:.8rem;font-weight:700;letter-spacing:.06em;color:#d8ccff}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 10px var(--lime);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{opacity:.35}}
+h1{font-family:Orbitron,sans-serif;font-size:clamp(2rem,6vw,3.55rem);line-height:1.12;font-weight:900;margin:18px 0 14px}
+.hero p.lead{color:var(--muted);font-size:1.06rem;max-width:34rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:14px;padding:14px 22px;font-weight:800;min-height:50px;border:1px solid transparent;transition:transform .15s}
+.btn:active{transform:scale(.98)}
+.btn-grad{background:var(--grad);color:#05050f;box-shadow:0 8px 28px rgba(0,229,255,.30)}
+.btn-ghost{background:rgba(0,229,255,.06);border-color:var(--line2);color:#fff}
+.btn-wa{background:#22c55e;color:#04150a;box-shadow:0 8px 24px rgba(34,197,94,.35)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:560px}
+@media(max-width:560px){.hero-stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:rgba(19,19,50,.72);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.stat b{font-family:"JetBrains Mono",monospace;font-size:1.15rem;color:var(--cyan);display:block}
+.stat span{color:var(--muted);font-size:.78rem}
+.owner{margin-top:26px;display:flex;gap:16px;align-items:center;width:100%;text-align:left;background:linear-gradient(120deg,rgba(0,229,255,.10),rgba(139,92,246,.14));border:1px solid var(--line2);border-radius:var(--r);padding:16px 18px}
+.owner:hover{border-color:var(--cyan)}
+.avatar{width:62px;height:62px;flex:0 0 62px;border-radius:50%;background:conic-gradient(from 210deg,var(--cyan),var(--violet),var(--pink),var(--cyan));display:grid;place-items:center;font-family:Orbitron,sans-serif;font-weight:900;font-size:1.25rem;color:#05050f;box-shadow:0 0 24px rgba(139,92,246,.55)}
+.owner h3{font-size:1.05rem}
+.owner p{color:var(--muted);font-size:.88rem}
+.owner .tap{margin-left:auto;color:var(--cyan);font-weight:800;font-size:.85rem;white-space:nowrap}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+.badge{font-size:.72rem;font-weight:700;border:1px solid var(--line);color:#cfe9ff;border-radius:999px;padding:3px 9px;background:rgba(0,229,255,.07)}
+.hero-grid>*{min-width:0}
+.phone-stage{position:relative;display:grid;place-items:center;min-height:470px;overflow:hidden;max-width:100%}
+.ring{position:absolute;inset:0;margin:auto;max-width:92vw;max-height:92vw;border:1px solid rgba(0,229,255,.28);border-radius:50%;animation:spin 26s linear infinite}
+.ring.r1{width:400px;height:400px;border-style:dashed}
+.ring.r2{width:510px;height:510px;border-color:rgba(139,92,246,.22);animation-duration:40s;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bigphone{position:relative;width:228px;height:462px;border-radius:38px;background:#0b0b22;border:3px solid #2b2b5e;box-shadow:0 30px 80px rgba(0,0,0,.7),0 0 60px rgba(0,229,255,.35);overflow:hidden;transform:rotate(-4deg)}
+.bigphone .screen{position:absolute;inset:9px;border-radius:30px;background:linear-gradient(165deg,#00e5ff,#3557ff 34%,#8b5cf6 62%,#ff4ecd);padding:20px 16px;color:#fff}
+.bigphone .notch{width:74px;height:20px;background:#05050f;border-radius:12px;margin:0 auto 18px}
+.bigphone .clock{font-family:Orbitron,sans-serif;font-size:2rem;font-weight:800;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.bigphone .date{font-size:.8rem;opacity:.92}
+.screen-card{background:rgba(5,5,20,.42);border:1px solid rgba(255,255,255,.35);border-radius:16px;padding:12px 14px;margin-top:16px}
+.screen-card small{letter-spacing:.14em;text-transform:uppercase;font-size:.64rem;opacity:.88}
+.screen-card b{font-family:"JetBrains Mono",monospace;font-size:1.3rem;display:block}
+.screen-card span{font-size:.8rem;opacity:.94}
+.float-chip{position:absolute;background:rgba(14,14,38,.94);border:1px solid var(--line2);border-radius:14px;padding:10px 14px;font-size:.82rem;font-weight:700;box-shadow:0 14px 34px rgba(0,0,0,.55);z-index:2}
+.float-chip b{color:var(--cyan);font-family:"JetBrains Mono",monospace}
+.fc1{top:34px;left:0}.fc2{bottom:52px;right:0}.fc3{top:46%;right:-4px}
+@media(max-width:520px){.fc3{display:none}.ring.r2{width:360px;height:360px}.ring.r1{width:320px;height:320px}}
+section{padding:52px 0 8px;scroll-margin-top:80px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;gap:10px 20px;margin-bottom:22px}
+.sec-head h2{font-family:Orbitron,sans-serif;font-size:clamp(1.45rem,4vw,2.1rem);font-weight:800;line-height:1.2}
+.sec-head p{color:var(--muted);max-width:38rem}
+.sec-tag{font-family:"JetBrains Mono",monospace;color:var(--cyan);font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;display:block;margin-bottom:6px}
+.demo-note{font-size:.82rem;color:var(--amber);border:1px dashed rgba(255,200,87,.5);border-radius:10px;padding:7px 12px;background:rgba(255,200,87,.06)}
+.filters{background:rgba(14,14,38,.85);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-bottom:20px}
+.searchrow{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.searchrow input{flex:1;min-width:200px;background:#08081c;border:1px solid var(--line2);border-radius:12px;color:#fff;padding:13px 16px;font:inherit;min-height:48px}
+.resultcount{align-self:center;color:var(--muted);font-family:"JetBrains Mono",monospace;font-size:.85rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips+.chips{margin-top:10px}
+.chip{background:#0a0a24;border:1px solid var(--line2);border-radius:999px;padding:9px 16px;font-weight:700;font-size:.88rem;min-height:40px;color:var(--muted)}
+.chip.on{background:var(--grad);color:#05050f;border-color:transparent;box-shadow:0 0 16px rgba(0,229,255,.4)}
+.chip-label{align-self:center;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(252px,1fr));gap:16px}
+@media(max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:11px}}
+@media(max-width:380px){.grid{grid-template-columns:1fr}}
+@media(max-width:560px){.card-actions{grid-template-columns:1fr}.card{padding:13px}.price{font-size:1.12rem}}
+.card{background:linear-gradient(170deg,var(--panel2),var(--panel) 55%);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:9px;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0 0 auto;height:2px;background:var(--grad)}
+.card:hover{border-color:var(--line2);box-shadow:0 16px 40px rgba(0,0,0,.5),0 0 24px rgba(139,92,246,.18)}
+.tagrow{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.brandtag{font-family:"JetBrains Mono",monospace;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan)}
+.offtag{background:rgba(163,255,94,.14);color:var(--lime);border:1px solid rgba(163,255,94,.4);font-size:.72rem;font-weight:800;border-radius:999px;padding:2px 9px}
+.mini-phone{height:150px;display:grid;place-items:center;background:radial-gradient(180px 110px at 50% 60%,rgba(139,92,246,.30),transparent 70%)}
+.mp{width:66px;height:134px;border-radius:14px;border:2.5px solid #34346e;position:relative;box-shadow:0 14px 30px rgba(0,0,0,.6),0 0 22px rgba(0,229,255,.22);overflow:hidden}
+.mp::before{content:"";position:absolute;top:5px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#05050f;box-shadow:0 0 0 1.5px rgba(255,255,255,.35)}
+.mp::after{content:attr(data-init);position:absolute;inset:auto 0 10px;text-align:center;font-family:Orbitron,sans-serif;font-weight:800;font-size:.95rem;color:rgba(255,255,255,.94);text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.card h3{font-size:1.02rem;line-height:1.3}
+.specs{display:flex;flex-wrap:wrap;gap:5px}
+.spec{font-size:.7rem;color:#c9d4ff;background:rgba(0,229,255,.08);border:1px solid var(--line);border-radius:7px;padding:2.5px 8px;font-weight:600}
+.variants{display:flex;flex-wrap:wrap;gap:6px}
+.var{background:#08081c;border:1px solid var(--line2);color:var(--muted);border-radius:9px;padding:7px 10px;font-size:.78rem;font-weight:700;min-height:36px}
+.var.on{background:rgba(0,229,255,.16);color:#fff;border-color:var(--cyan);box-shadow:0 0 12px rgba(0,229,255,.35)}
+.price-row{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin-top:auto}
+.price{font-family:"JetBrains Mono",monospace;font-size:1.3rem;font-weight:800}
+.mrp{color:var(--faint);text-decoration:line-through;font-family:"JetBrains Mono",monospace;font-size:.86rem}
+.emi-line{font-size:.84rem;color:var(--muted)}
+.emi-line b{color:var(--cyan);font-family:"JetBrains Mono",monospace}
+.card-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.addbtn{background:var(--grad);border:none;color:#05050f;font-weight:800;border-radius:11px;padding:12px 6px;min-height:46px}
+.orderbtn{background:rgba(34,197,94,.14);border:1px solid rgba(34,197,94,.55);color:#7dffa8;font-weight:800;border-radius:11px;padding:12px 6px;min-height:46px;display:inline-flex;align-items:center;justify-content:center}
+.soldout{position:absolute;inset:0;background:rgba(5,5,16,.8);display:grid;place-items:center;z-index:3}
+.soldout span{font-family:Orbitron,sans-serif;font-weight:800;letter-spacing:.14em;border:2px solid var(--pink);color:var(--pink);padding:8px 18px;border-radius:12px;transform:rotate(-6deg)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:44px 16px;border:1px dashed var(--line2);border-radius:var(--r)}
+.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:900px){.tool-grid{grid-template-columns:1fr}}
+.tool{background:linear-gradient(165deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.tool h3{font-family:Orbitron,sans-serif;font-size:1.12rem;margin-bottom:6px}
+.tool>p{color:var(--muted);font-size:.92rem;margin-bottom:16px}
+.field{margin-bottom:16px}
+.field label{display:flex;justify-content:space-between;font-weight:700;font-size:.9rem;margin-bottom:8px;gap:10px}
+.field label output{font-family:"JetBrains Mono",monospace;color:var(--cyan)}
+input[type=range]{width:100%;accent-color:var(--cyan);height:36px}
+select,input[type=text],input[type=tel],input[type=date]{width:100%;background:#08081c;border:1px solid var(--line2);border-radius:12px;color:#fff;padding:12px 14px;font:inherit;min-height:48px}
+select:focus,input:focus{outline:2px solid var(--cyan);outline-offset:1px}
+.tenures{display:flex;flex-wrap:wrap;gap:8px}
+.result-box{background:#07071a;border:1px solid var(--line2);border-radius:14px;padding:16px;margin-top:6px}
+.result-box .big{font-family:"JetBrains Mono",monospace;font-size:clamp(1.45rem,5vw,1.9rem);font-weight:800;color:var(--cyan)}
+.result-box .rows{display:grid;gap:5px;margin-top:10px;font-size:.9rem;color:var(--muted)}
+.result-box .rows div{display:flex;justify-content:space-between;gap:12px}
+.result-box .rows b{color:#fff;font-family:"JetBrains Mono",monospace;text-align:right}
+.fine{font-size:.8rem;color:var(--faint);margin-top:12px}
+.partners{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.partner{border:1px solid var(--line);border-radius:9px;padding:6px 12px;font-size:.8rem;font-weight:700;color:#cfe9ff;background:rgba(0,229,255,.05)}
+.acc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:13px}
+@media(max-width:480px){.acc-grid{grid-template-columns:1fr 1fr}}
+.acc{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:7px;position:relative}
+.acc .icon{width:52px;height:52px;border-radius:14px;background:linear-gradient(140deg,rgba(0,229,255,.18),rgba(139,92,246,.22));border:1px solid var(--line2);display:grid;place-items:center}
+.acc .icon svg{width:27px;height:27px;stroke:var(--cyan);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.acc h3{font-size:.96rem;line-height:1.3}
+.acc p{color:var(--muted);font-size:.82rem}
+.acc .price{font-size:1.08rem}
+.acc button{margin-top:auto}
+.grade{position:absolute;top:14px;right:14px;background:var(--amber);color:#1a1200;font-weight:900;font-size:.72rem;border-radius:8px;padding:3px 9px;z-index:2}
+.health{height:8px;background:#08081c;border-radius:99px;overflow:hidden;border:1px solid var(--line)}
+.health i{display:block;height:100%;background:linear-gradient(90deg,var(--lime),var(--cyan))}
+.repair-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:16px}
+@media(max-width:900px){.repair-grid{grid-template-columns:1fr}}
+.issue-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:16px}
+@media(max-width:480px){.issue-grid{grid-template-columns:1fr}}
+.issue{text-align:left;background:#0a0a24;border:1px solid var(--line2);border-radius:13px;padding:13px 15px;min-height:56px}
+.issue b{display:block;font-size:.94rem}
+.issue span{color:var(--muted);font-size:.8rem;font-family:"JetBrains Mono",monospace}
+.issue.on{border-color:var(--cyan);background:rgba(0,229,255,.12);box-shadow:0 0 16px rgba(0,229,255,.3)}
+.slotchips{display:flex;flex-wrap:wrap;gap:8px}
+.form2{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+@media(max-width:560px){.form2{grid-template-columns:1fr}}
+.strip{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+.strip span{flex:1;min-width:150px;text-align:center;border:1px solid var(--line);background:rgba(0,229,255,.05);border-radius:13px;padding:13px 10px;font-weight:700;font-size:.88rem}
+.strip span b{color:var(--cyan);display:block;font-family:Orbitron,sans-serif;font-size:.82rem;margin-bottom:3px}
+.bill-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;align-items:start}
+@media(max-width:900px){.bill-grid{grid-template-columns:1fr}}
+.bill-items{display:grid;gap:10px}
+.bill-item{display:flex;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:13px 15px}
+.bill-item h4{font-size:.94rem;line-height:1.35}
+.bill-item p{color:var(--muted);font-size:.8rem}
+.qty{display:flex;align-items:center;gap:4px;margin-left:auto}
+.qty button{width:38px;height:38px;border-radius:10px;background:#0a0a24;border:1px solid var(--line2);font-size:1.05rem;font-weight:800}
+.qty b{min-width:26px;text-align:center;font-family:"JetBrains Mono",monospace}
+.line-total{font-family:"JetBrains Mono",monospace;font-weight:800;min-width:84px;text-align:right}
+@media(max-width:560px){.line-total{display:none}}
+.summary{background:linear-gradient(165deg,#15153c,#0c0c26);border:1px solid var(--line2);border-radius:var(--r);padding:22px;position:sticky;top:84px}
+@media(max-width:900px){.summary{position:static}}
+.summary h3{font-family:Orbitron,sans-serif;margin-bottom:14px}
+.sum-row{display:flex;justify-content:space-between;gap:14px;padding:7px 0;color:var(--muted);font-size:.94rem}
+.sum-row b{color:#fff;font-family:"JetBrains Mono",monospace}
+.sum-row.disc b{color:var(--lime)}
+.sum-total{border-top:1px dashed var(--line2);margin-top:10px;padding-top:14px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.sum-total b{font-family:"JetBrains Mono",monospace;font-size:1.65rem;color:var(--cyan)}
+.promo-row{display:flex;gap:9px;margin:14px 0 8px}
+.promo-row input{flex:1;text-transform:uppercase;min-width:0}
+.promo-row button{background:rgba(0,229,255,.14);border:1px solid var(--cyan);color:#fff;font-weight:800;border-radius:12px;padding:0 18px;min-height:48px}
+.promo-hints{display:flex;flex-wrap:wrap;gap:7px}
+.promo-hints button{background:none;border:1px dashed var(--line2);color:var(--muted);border-radius:999px;padding:7px 12px;font-size:.78rem;font-weight:700;min-height:36px;font-family:"JetBrains Mono",monospace}
+.promo-msg{font-size:.85rem;margin-top:8px;min-height:1.2em}
+.upi-note{background:rgba(255,200,87,.07);border:1px solid rgba(255,200,87,.4);border-radius:12px;padding:12px 14px;font-size:.86rem;color:#ffe2a8;margin:14px 0}
+.rev-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.rev{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:19px}
+.stars{color:var(--amber);letter-spacing:3px;margin-bottom:9px}
+.rev p{color:#dfe3ff;font-size:.94rem}
+.rev footer{margin-top:13px;color:var(--muted);font-size:.84rem}
+.rev footer b{color:#fff;display:block}
+.faq{display:grid;gap:10px;max-width:820px}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:4px 18px}
+.faq summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:48px;display:flex;align-items:center;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";margin-left:auto;color:var(--cyan);font-size:1.3rem;font-weight:800}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--muted);padding:0 0 16px;font-size:.93rem}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:820px){.visit-grid{grid-template-columns:1fr}}
+.visit-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.visit-card h3{font-family:Orbitron,sans-serif;margin-bottom:12px}
+.hours{display:grid;gap:6px;color:var(--muted);font-size:.93rem}
+.hours div{display:flex;justify-content:space-between;gap:14px}
+.hours .today{color:#fff;font-weight:800}
+.open-pill{display:inline-flex;gap:8px;align-items:center;font-weight:800;border-radius:999px;padding:6px 14px;font-size:.85rem;margin-bottom:14px}
+.open-pill.open{background:rgba(163,255,94,.13);color:var(--lime);border:1px solid rgba(163,255,94,.45)}
+.open-pill.closed{background:rgba(255,78,205,.12);color:#ff9ae2;border:1px solid rgba(255,78,205,.45)}
+footer.site{margin-top:60px;border-top:1px solid var(--line);padding:30px 0 14px;color:var(--muted);font-size:.88rem}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:center}
+footer.site button{background:none;border:none;color:var(--faint);font-weight:700;min-height:40px;padding:8px 4px}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(7,7,22,.95);backdrop-filter:blur(14px);border-top:1px solid var(--line2);padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.stickybar .inner{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.sticky-total small{display:block;color:var(--muted);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase}
+.sticky-total b{font-family:"JetBrains Mono",monospace;font-size:1.22rem;color:var(--cyan)}
+.sticky-total span{color:var(--muted);font-size:.8rem}
+.stickybar .btn{padding:12px 18px;min-height:48px}
+.stickybar .spacer{flex:1}
+@media(max-width:520px){.stickybar .btn-ghost{display:none}.stickybar .btn-wa{flex:1}}
+.overlay{position:fixed;inset:0;background:rgba(3,3,12,.8);backdrop-filter:blur(5px);z-index:90;display:none;place-items:end center}
+.overlay.show{display:grid}
+@media(min-width:700px){.overlay{place-items:center;padding:20px}}
+.sheet{background:linear-gradient(170deg,#15153c,#0b0b24);border:1px solid var(--line2);border-radius:22px 22px 0 0;width:100%;max-width:640px;max-height:92dvh;overflow:auto;padding:26px 24px calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+@media(min-width:700px){.sheet{border-radius:22px}}
+.sheet h2{font-family:Orbitron,sans-serif;font-size:1.28rem;margin-bottom:6px;padding-right:44px}
+.sheet .sub{color:var(--muted);font-size:.92rem;margin-bottom:18px}
+.close-x{float:right;width:42px;height:42px;border-radius:12px;background:#0a0a24;border:1px solid var(--line2);font-size:1.1rem;font-weight:800}
+.profile-rows{display:grid;gap:12px}
+.profile-rows div{background:rgba(0,229,255,.05);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.profile-rows b{color:var(--cyan);display:block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
+.profile-rows p{color:#dfe3ff;font-size:.93rem}
+.toast{position:fixed;left:50%;bottom:110px;transform:translate(-50%,16px);background:#10102e;border:1px solid var(--cyan);color:#fff;font-weight:700;border-radius:13px;padding:13px 20px;z-index:120;opacity:0;pointer-events:none;transition:.25s;box-shadow:0 16px 40px rgba(0,0,0,.6);max-width:92vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.owner-tools{display:grid;gap:20px}
+.owner-tools h4{font-family:Orbitron,sans-serif;font-size:.92rem;margin-bottom:9px;color:var(--cyan)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="offerbar"><div class="wrap">
+<span id="offerText">🎉 <b>New Year Sale</b> — Zero down payment EMI + up to ₹2,000 exchange bonus</span>
+<span class="countdown" aria-label="Sale countdown"><span id="cdD">00</span><small>days</small><span id="cdH">00</span><small>hrs</small><span id="cdM">00</span><small>min</small><span id="cdS">00</span><small>sec</small></span>
+</div></div>
+<header><div class="wrap nav">
+<a class="logo" href="#top"><span class="logo-mark">N</span><span><b>NOVAMOBILES</b><small>Gurdaspur</small></span></a>
+<nav class="navlinks" aria-label="Sections"><a href="#phones">Phones</a><a href="#emi">EMI</a><a href="#exchange">Exchange</a><a href="#accessories">Accessories</a><a href="#repair">Repair</a><a href="#secondhand">Second-Hand</a><a href="#visit">Visit</a></nav>
+<a class="callbtn" href="tel:+919876625388">Call 98766 25388</a>
+</div></header>
+<main id="top">
+<div class="wrap hero"><div class="hero-grid">
+<div>
+<span class="eyebrow"><i></i> Open today in Gurdaspur · Demo store</span>
+<h1>Your next phone,<br><span class="grad-text">priced live.</span><br>EMI from ₹833/mo.</h1>
+<p class="lead">Browse 20 latest phones with demo prices, check your EMI and old-phone exchange value in seconds, book a repair slot — then order on WhatsApp. No shop visit needed to know the rate.</p>
+<div class="hero-ctas">
+<a class="btn btn-grad" href="#phones">Browse Phones ↓</a>
+<a class="btn btn-wa" href="https://wa.me/919876625388?text=Hi%20NovaMobiles%2C%20I%20want%20to%20ask%20about%20a%20phone." target="_blank" rel="noopener">WhatsApp Us</a>
+<a class="btn btn-ghost" href="#repair">Book Repair</a>
+</div>
+<div class="hero-stats">
+<div class="stat"><b>20+</b><span>Phones in catalog</span></div>
+<div class="stat"><b>0%</b><span>Down payment*</span></div>
+<div class="stat"><b>45 min</b><span>Screen repair*</span></div>
+<div class="stat"><b>4.8★</b><span>Customer rating</span></div>
+</div>
+<button class="owner" id="ownerCard" aria-haspopup="dialog">
+<span class="avatar" aria-hidden="true">RK</span>
+<span><h3>Rajesh Kumar <span style="color:var(--faint);font-size:.8rem">(demo profile)</span></h3>
+<p>Owner &amp; Head Technician · 12+ years in mobile sales &amp; chip-level repair</p>
+<span class="badges"><span class="badge">Chip-Level Repair</span><span class="badge">EMI Expert</span><span class="badge">Data Recovery</span></span></span>
+<span class="tap">View Profile →</span>
+</button>
+</div>
+<div class="phone-stage" aria-hidden="true">
+<div class="ring r1"></div><div class="ring r2"></div>
+<div class="float-chip fc1">Exchange bonus <b>+₹2,000</b></div>
+<div class="float-chip fc2">Zero down payment <b>EMI*</b></div>
+<div class="float-chip fc3">Screen repair <b>45 min*</b></div>
+<div class="bigphone"><div class="screen">
+<div class="notch"></div>
+<div class="clock" id="phoneClock">10:24</div>
+<div class="date" id="phoneDate">Gurdaspur, Punjab</div>
+<div class="screen-card"><small>Flagship of the week</small><b>₹6,667/mo</b><span>Galaxy S25 Ultra · 12GB + 256GB<br>or ₹79,999 full price (demo)</span></div>
+<div class="screen-card"><small>Your old phone</small><b>Up to ₹40,000</b><span>Exchange value + ₹2,000 bonus*</span></div>
+</div></div>
+</div>
+</div></div>
+
+<section id="phones"><div class="wrap">
+<div class="sec-head">
+<div><span class="sec-tag">// 01 · Catalog</span><h2>Latest Phones, <span class="grad-text">Live Prices</span></h2></div>
+<p>Pick a RAM/storage variant — price and monthly EMI update instantly. Add to your bill or order straight on WhatsApp.</p>
+<span class="demo-note">Demo prices — final rate confirmed at shop / on WhatsApp</span>
+</div>
+<div class="filters">
+<div class="searchrow"><input type="text" id="search" placeholder="Search phone… e.g. iPhone, Galaxy, Note" aria-label="Search phones"><span class="resultcount" id="resultCount"></span></div>
+<div class="chips" id="brandChips"><span class="chip-label">Brand</span></div>
+<div class="chips" id="budgetChips"><span class="chip-label">Budget</span></div>
+</div>
+<div class="grid" id="phoneGrid"></div>
+</div></section>
+
+<section id="emi"><div class="wrap">
+<div class="sec-head">
+<div><span class="sec-tag">// 02 · Finance</span><h2>EMI &amp; Exchange <span class="grad-text">Calculators</span></h2></div>
+<p>Know your monthly payment and old-phone value before you step into the shop.</p>
+</div>
+<div class="tool-grid">
+<div class="tool">
+<h3>💳 EMI Calculator</h3>
+<p>Slide the price, choose down payment and tenure — monthly EMI updates live.</p>
+<div class="field"><label>Phone price <output id="emiPriceOut"></output></label><input type="range" id="emiPrice" min="8000" max="120000" step="500" value="24999" aria-label="Phone price"></div>
+<div class="field"><label>Down payment <output id="emiDownOut"></output></label><input type="range" id="emiDown" min="0" max="60000" step="500" value="0" aria-label="Down payment"></div>
+<div class="field"><label>Tenure</label><div class="tenures" id="tenures"></div></div>
+<div class="result-box">
+<small style="color:var(--muted);letter-spacing:.14em;text-transform:uppercase">You pay monthly</small>
+<div class="big" id="emiMonthly">—</div>
+<div class="rows">
+<div><span>Loan amount</span><b id="emiLoan">—</b></div>
+<div><span>Total payable (down + EMI)</span><b id="emiTotal">—</b></div>
+<div><span>Interest (no-cost EMI*)</span><b>₹0</b></div>
+</div></div>
+<div class="partners"><span class="partner">Bajaj Finserv*</span><span class="partner">TVS Credit*</span><span class="partner">HDFC Bank*</span><span class="partner">Home Credit*</span></div>
+<p class="fine">*Demo finance partners. EMI approval depends on the finance company's eligibility check — Aadhaar, PAN and bank details usually required. No-cost EMI on select models/tenures.</p>
+</div>
+<div class="tool" id="exchange">
+<h3>♻️ Exchange Estimator</h3>
+<p>Tell us about your old phone — get an estimated value range plus sale bonus.</p>
+<div class="form2">
+<div class="field"><label for="exBrand">Old phone brand</label><select id="exBrand"><option>Samsung</option><option>Apple iPhone</option><option>Vivo</option><option>Oppo</option><option>Realme</option><option>Redmi / Xiaomi</option><option>OnePlus</option><option>Other</option></select></div>
+<div class="field"><label for="exSegment">It was bought for</label><select id="exSegment"><option value="budget">Under ₹15,000</option><option value="mid" selected>₹15,000 – ₹30,000</option><option value="premium">₹30,000 – ₹55,000</option><option value="flagship">Above ₹55,000 / iPhone Pro</option></select></div>
+<div class="field"><label for="exAge">Age of phone</label><select id="exAge"><option value="0.5">Under 1 year</option><option value="1.5" selected>1 – 2 years</option><option value="2.5">2 – 3 years</option><option value="4">3+ years</option></select></div>
+<div class="field"><label for="exCond">Condition</label><select id="exCond"><option value="1">Like new — no scratches</option><option value="0.8" selected>Good — light scratches</option><option value="0.55">Cracked screen / back</option><option value="0.3">Faulty — battery/display issue</option></select></div>
+</div>
+<div class="result-box">
+<small style="color:var(--muted);letter-spacing:.14em;text-transform:uppercase">Estimated exchange value</small>
+<div class="big" id="exValue">—</div>
+<div class="rows">
+<div><span>New Year exchange bonus</span><b id="exBonus">—</b></div>
+<div><span>Total benefit on new phone</span><b id="exTotal">—</b></div>
+</div></div>
+<button class="btn btn-wa" id="exWhats" style="width:100%;margin-top:14px">Claim This Exchange on WhatsApp</button>
+<p class="fine">Estimate only. Final value is confirmed after physical checking at the shop (screen, battery health, IMEI, box/bill). Bring Aadhaar for exchange paperwork.</p>
+</div>
+</div>
+</div></section>
+
+<section id="accessories"><div class="wrap">
+<div class="sec-head">
+<div><span class="sec-tag">// 03 · Add-ons</span><h2>Accessories <span class="grad-text">That Fit</span></h2></div>
+<p>Covers, glass, chargers, earbuds and watches — add them to the same bill as your phone.</p>
+<span class="demo-note">Demo prices</span>
+</div>
+<div class="acc-grid" id="accGrid"></div>
+</div></section>
+
+<section id="repair"><div class="wrap">
+<div class="sec-head">
+<div><span class="sec-tag">// 04 · Service Desk</span><h2>Repair Booking, <span class="grad-text">Estimate First</span></h2></div>
+<p>Select the problem to see an estimated price range, pick a slot, and confirm on WhatsApp. Most screen repairs done the same day.</p>
+</div>
+<div class="repair-grid">
+<div class="tool">
+<h3>🔧 What's wrong with your phone?</h3>
+<p>Tap an issue — estimate updates instantly.</p>
+<div class="issue-grid" id="issueGrid"></div>
+<div class="form2">
+<div class="field"><label for="repBrand">Brand</label><select id="repBrand"><option>Samsung</option><option>Apple iPhone</option><option>Vivo</option><option>Oppo</option><option>Realme</option><option>Redmi / Xiaomi</option><option>OnePlus</option><option>Other</option></select></div>
+<div class="field"><label for="repModel">Model</label><input type="text" id="repModel" placeholder="e.g. Galaxy A55 / iPhone 13"></div>
+</div>
+<div class="strip">
+<span><b>CHIP-LEVEL</b>Board &amp; IC repair</span>
+<span><b>SOFTWARE</b>Flashing &amp; unlocking*</span>
+<span><b>DATA RECOVERY</b>Dead phone data*</span>
+</div>
+</div>
+<div class="tool">
+<h3>📅 Pick your slot</h3>
+<p>We confirm availability on WhatsApp before you come.</p>
+<div class="field"><label for="repDate">Date</label><input type="date" id="repDate"></div>
+<div class="field"><label>Time slot</label><div class="slotchips" id="slotChips"></div></div>
+<div class="form2">
+<div class="field"><label for="repName">Your name</label><input type="text" id="repName" placeholder="Full name" autocomplete="name"></div>
+<div class="field"><label for="repPhone">Mobile number</label><input type="tel" id="repPhone" placeholder="10-digit number" autocomplete="tel" inputmode="tel"></div>
+</div>
+<div class="result-box">
+<small style="color:var(--muted);letter-spacing:.14em;text-transform:uppercase">Estimated repair cost</small>
+<div class="big" id="repEstimate">—</div>
+<div class="rows"><div><span>Issue</span><b id="repIssueName">—</b></div><div><span>Typical time</span><b id="repTime">—</b></div></div>
+</div>
+<button class="btn btn-wa" id="repWhats" style="width:100%;margin-top:14px">Book Repair on WhatsApp</button>
+<p class="fine">Estimate only — exact quote after diagnosis at the shop. *Software/data services subject to ownership verification. Parts quality &amp; repair warranty confirmed by owner at booking.</p>
+</div>
+</div>
+</div></section>
+
+<section id="secondhand"><div class="wrap">
+<div class="sec-head">
+<div><span class="sec-tag">// 05 · Pre-owned</span><h2>Second-Hand Phones, <span class="grad-text">Checked &amp; Graded</span></h2></div>
+<p>Every pre-owned phone is tested for battery, display, camera and IMEI before listing.</p>
+<span class="demo-note">Demo stock &amp; prices</span>
+</div>
+<div class="grid" id="shGrid"></div>
+</div></section>
+
+<section id="bill"><div class="wrap">
+<div class="sec-head">
+<div><span class="sec-tag">// 06 · Your Bill</span><h2>Live Bill, <span class="grad-text">No Surprises</span></h2></div>
+<p>Everything you added, with promo discount and monthly EMI — send the full bill to us on WhatsApp to confirm.</p>
+</div>
+<div class="bill-grid">
+<div class="bill-items" id="billItems"></div>
+<div class="summary">
+<h3>🧾 Bill Summary</h3>
+<div class="sum-row"><span>Subtotal</span><b id="sumSub">₹0</b></div>
+<div class="sum-row disc" id="sumDiscRow" style="display:none"><span id="sumDiscLabel">Promo discount</span><b id="sumDisc">−₹0</b></div>
+<div class="sum-row"><span>EMI (12 months, no-cost*)</span><b id="sumEmi">₹0/mo</b></div>
+<div class="sum-total"><span>Total to pay</span><b id="sumTotal">₹0</b></div>
+<div class="promo-row"><input type="text" id="promoInput" placeholder="Promo code" aria-label="Promo code"><button id="promoApply">Apply</button></div>
+<div class="promo-hints">
+<button data-promo="NEWYEAR5">NEWYEAR5 · 5% off*</button>
+<button data-promo="STUDENT1000">STUDENT1000 · ₹1,000 off*</button>
+<button data-promo="FREEBUDS">FREEBUDS · ₹1,299 off*</button>
+</div>
+<p class="promo-msg" id="promoMsg" role="status"></p>
+<div class="upi-note">💡 <b>UPI advance:</b> Pay a small token advance by UPI to block your phone — the shop confirms your order on WhatsApp first. Nothing is auto-confirmed online.</div>
+<button class="btn btn-wa" id="billWhats" style="width:100%">Send Bill &amp; Order on WhatsApp</button>
+<p class="fine">*Promo terms: NEWYEAR5 = 5% off up to ₹2,000. STUDENT1000 = ₹1,000 off on orders above ₹15,000 with student ID. FREEBUDS = ₹1,299 off on orders above ₹24,999. One promo per bill. Demo offers.</p>
+</div>
+</div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+<div class="sec-head">
+<div><span class="sec-tag">// 07 · Reviews</span><h2>Gurdaspur <span class="grad-text">Trusts Us</span></h2></div>
+<p>Demo reviews shown for layout — real Google reviews will appear here on the live site.</p>
+</div>
+<div class="rev-grid">
+<article class="rev"><div class="stars">★★★★★</div><p>"Bought my Vivo on zero down payment EMI. Everything — price, EMI, exchange of my old phone — was clear before I visited. Billing took 15 minutes."</p><footer><b>Harpreet Singh</b>Batala Road, Gurdaspur</footer></article>
+<article class="rev"><div class="stars">★★★★★</div><p>"iPhone screen replaced the same evening. They showed the estimate on WhatsApp first and the final bill matched it. Very professional."</p><footer><b>Simran Kaur</b>Civil Lines, Gurdaspur</footer></article>
+<article class="rev"><div class="stars">★★★★★</div><p>"Got ₹7,500 for my 2-year-old Realme plus exchange bonus on a new Samsung. Best rate I checked in three shops."</p><footer><b>Rohit Sharma</b>Dhariwal</footer></article>
+<article class="rev"><div class="stars">★★★★☆</div><p>"Second-hand OnePlus with 91% battery health, exactly as listed. One month shop warranty gave full confidence."</p><footer><b>Amanpreet Gill</b>Qadian</footer></article>
+</div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<div class="sec-head">
+<div><span class="sec-tag">// 08 · FAQ</span><h2>Questions, <span class="grad-text">Answered</span></h2></div>
+</div>
+<div class="faq">
+<details><summary>What documents do I need for EMI?</summary><p>Usually Aadhaar card, PAN card, and bank account details (passbook/statement or debit card). Approval is done by the finance company — carry originals, and the whole process typically takes 15–20 minutes at the shop.</p></details>
+<details><summary>Is zero down payment really available?</summary><p>On select models and finance schemes, yes — subject to eligibility. Use the EMI calculator above with ₹0 down payment to see your monthly amount, then confirm the scheme for your chosen model on WhatsApp.</p></details>
+<details><summary>How is my old phone's exchange value decided?</summary><p>The website gives an estimate range. Final value is confirmed after physical checking — screen condition, battery health, camera, IMEI and whether you have the box/bill. Aadhaar is required for exchange paperwork.</p></details>
+<details><summary>How long does a screen repair take?</summary><p>Most LCD/AMOLED screen replacements are done in 45 minutes to 2 hours if the part is in stock. Book a slot above and we'll confirm part availability on WhatsApp before you come.</p></details>
+<details><summary>Do second-hand phones come with warranty?</summary><p>Demo policy shown here is a 1-month shop warranty on pre-owned phones covering functional faults (not physical/water damage). The owner confirms the exact warranty on your bill at purchase.</p></details>
+<details><summary>Can I order on WhatsApp and pick up from the shop?</summary><p>Yes. Add items to your bill, send it on WhatsApp, and we'll confirm stock and keep your phone ready. A small UPI token advance can block high-demand models — only after we confirm on chat.</p></details>
+</div>
+</div></section>
+
+<section id="visit"><div class="wrap">
+<div class="sec-head">
+<div><span class="sec-tag">// 09 · Visit</span><h2>Walk In, <span class="grad-text">Walk Out Upgraded</span></h2></div>
+</div>
+<div class="visit-grid">
+<div class="visit-card">
+<h3>📍 NovaMobiles, Gurdaspur</h3>
+<span class="open-pill open" id="openPill">● Checking hours…</span>
+<p style="color:var(--muted);margin-bottom:16px">Main Market Road, Near Bus Stand,<br>Gurdaspur, Punjab 143521 <span style="color:var(--amber)">(demo address)</span></p>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<a class="btn btn-grad" href="https://www.google.com/maps/search/?api=1&query=mobile+shop+near+bus+stand+Gurdaspur+Punjab" target="_blank" rel="noopener">Get Directions</a>
+<a class="btn btn-ghost" href="tel:+919876625388">Call 98766 25388</a>
+<a class="btn btn-wa" href="https://wa.me/919876625388?text=Hi%20NovaMobiles%2C%20I%20have%20a%20question." target="_blank" rel="noopener">WhatsApp</a>
+</div>
+<p class="fine">Brand names are shown only to identify catalog models. Authorised-dealer status is confirmed by the shop owner.</p>
+</div>
+<div class="visit-card">
+<h3>🕙 Shop Hours</h3>
+<div class="hours" id="hoursList"></div>
+</div>
+</div>
+</div></section>
+</main>
+
+<footer class="site"><div class="wrap">
+<span><b style="color:#fff;font-family:Orbitron,sans-serif">NOVAMOBILES</b> · Gurdaspur · Demo website — prices, stock &amp; offers are sample data.</span>
+<span>Call / WhatsApp: <a href="tel:+919876625388" style="color:var(--cyan);font-weight:800">98766 25388</a></span>
+<button id="ownerPanelBtn">Owner Panel</button>
+</div></footer>
+
+<div class="stickybar"><div class="inner">
+<div class="sticky-total"><small>Your bill</small><b id="stickyTotal">₹0</b> <span id="stickyCount">· 0 items</span></div>
+<div class="spacer"></div>
+<a class="btn btn-ghost" href="#bill">View Bill</a>
+<button class="btn btn-wa" id="stickyWhats">Order on WhatsApp</button>
+</div></div>
+
+<div class="overlay" id="ownerOverlay" role="dialog" aria-modal="true" aria-label="Owner profile">
+<div class="sheet">
+<button class="close-x" data-close aria-label="Close">✕</button>
+<h2>Rajesh Kumar</h2>
+<p class="sub">Owner &amp; Head Technician, NovaMobiles Gurdaspur <span style="color:var(--amber)">(demo profile — owner details to be replaced)</span></p>
+<div class="profile-rows">
+<div><b>Background</b><p>Started repairing phones in 2013 from a small counter in Main Market, Gurdaspur. Built NovaMobiles into the area's go-to store for honest pricing, EMI guidance and chip-level repair.</p></div>
+<div><b>Study &amp; Training</b><p>Diploma in Mobile Hardware &amp; Chip-Level Repair; advanced training in board-level diagnostics, microsoldering and data recovery.</p></div>
+<div><b>Certificates</b><p>Chip-Level Repair Certification · Authorised Service Training (brand programs) · EMI &amp; Finance Partner Training.</p></div>
+<div><b>Achievements</b><p>25,000+ phones sold · 9,000+ successful repairs · 4.8★ average customer rating · Same-day repair desk since 2019.</p></div>
+<div><b>Experience</b><p>12+ years across mobile sales, exchange valuation, finance/EMI processing and advanced repair — personally checks every second-hand phone before it is listed.</p></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px">
+<a class="btn btn-wa" href="https://wa.me/919876625388?text=Hi%2C%20I%20want%20to%20talk%20to%20the%20owner%20about%20a%20phone." target="_blank" rel="noopener">Chat with Owner</a>
+<a class="btn btn-ghost" href="tel:+919876625388">Call 98766 25388</a>
+</div>
+</div></div>
+
+<div class="overlay" id="panelOverlay" role="dialog" aria-modal="true" aria-label="Owner panel">
+<div class="sheet">
+<button class="close-x" data-close aria-label="Close">✕</button>
+<h2>Owner Panel</h2>
+<p class="sub">Demo controls — changes apply on this page for this session only.</p>
+<div class="owner-tools">
+<div><h4>EDIT OFFER BANNER</h4>
+<div class="promo-row" style="margin:0"><input type="text" id="panelOffer" placeholder="New offer text" style="text-transform:none"><button id="panelOfferBtn">Update</button></div></div>
+<div><h4>MARK PHONE SOLD OUT / BACK IN STOCK</h4>
+<div class="promo-row" style="margin:0"><select id="panelSold" style="flex:1"></select><button id="panelSoldBtn">Toggle</button></div></div>
+<div><h4>ADD A PHONE TO CATALOG</h4>
+<div class="form2">
+<input type="text" id="panelName" placeholder="Phone name">
+<select id="panelBrand"><option>Samsung</option><option>Vivo</option><option>Oppo</option><option>Realme</option><option>Redmi</option><option>iPhone</option><option>OnePlus</option><option>iQOO</option></select>
+<input type="text" id="panelPrice" placeholder="Price ₹" inputmode="numeric">
+<input type="text" id="panelVariant" placeholder="Variant e.g. 8GB + 128GB">
+</div>
+<button class="btn btn-grad" id="panelAddBtn" style="width:100%;margin-top:11px">Add Phone</button></div>
+<div><h4>DOWNLOAD CURRENT BILL (CSV)</h4>
+<button class="btn btn-ghost" id="panelCsvBtn" style="width:100%">Download Bill CSV</button></div>
+</div>
+</div></div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+var WA="919876625388";
+function inr(n){return "₹"+Math.round(n).toLocaleString("en-IN");}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+function waLink(msg){return "https://wa.me/"+WA+"?text="+encodeURIComponent(msg);}
+var toastTimer;
+function toast(msg){var t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.classList.remove("show");},2600);}
+
+/* ---------- catalog data (demo prices) ---------- */
+var PHONES=[
+{name:"Redmi 14C 5G",brand:"Redmi",specs:["6.88\" 120Hz","50MP","5160mAh"],c:["#00c6ff","#0072ff"],v:[["4GB + 64GB",9999,13999],["6GB + 128GB",11999,15999]]},
+{name:"Realme Narzo 80 Lite 5G",brand:"Realme",specs:["6.67\" 120Hz","50MP","6000mAh"],c:["#f7971e","#ffd200"],v:[["6GB + 128GB",11499,14999],["8GB + 256GB",13999,17999]]},
+{name:"Vivo Y29 5G",brand:"Vivo",specs:["6.68\" 120Hz","50MP","5500mAh"],c:["#3557ff","#00e5ff"],v:[["6GB + 128GB",13999,17999],["8GB + 256GB",16499,20999]]},
+{name:"Samsung Galaxy A16 5G",brand:"Samsung",specs:["6.7\" AMOLED","50MP","5000mAh"],c:["#232526","#414345"],v:[["6GB + 128GB",14499,18999],["8GB + 256GB",17499,21999]]},
+{name:"Oppo A5 Pro 5G",brand:"Oppo",specs:["6.67\" 120Hz","50MP","5800mAh"],c:["#11998e","#38ef7d"],v:[["8GB + 128GB",15999,19999],["8GB + 256GB",17999,22999]]},
+{name:"iQOO Z10 5G",brand:"iQOO",specs:["6.77\" AMOLED","50MP OIS","7300mAh"],c:["#f12711","#f5af19"],v:[["8GB + 128GB",18999,23999],["12GB + 256GB",21999,26999]]},
+{name:"Redmi Note 14 5G",brand:"Redmi",specs:["6.67\" AMOLED","108MP","5110mAh"],c:["#8e2de2","#ff6a00"],v:[["6GB + 128GB",17999,22999],["8GB + 256GB",20999,25999]]},
+{name:"Realme P3 Pro 5G",brand:"Realme",specs:["6.83\" AMOLED","50MP OIS","6000mAh"],c:["#00b09b","#96c93d"],v:[["8GB + 128GB",21999,27999],["12GB + 256GB",24999,30999]]},
+{name:"Vivo V50e 5G",brand:"Vivo",specs:["6.77\" AMOLED","50MP OIS","5600mAh"],c:["#654ea3","#eaafc8"],v:[["8GB + 128GB",23999,29999],["8GB + 256GB",25999,31999]]},
+{name:"Oppo Reno 13 5G",brand:"Oppo",specs:["6.59\" AMOLED","50MP OIS","5600mAh"],c:["#1e3c72","#2a5298"],v:[["8GB + 128GB",27999,34999],["12GB + 256GB",31999,39999]]},
+{name:"Samsung Galaxy A55 5G",brand:"Samsung",specs:["6.6\" AMOLED","50MP OIS","5000mAh"],c:["#0f2027","#2c5364"],v:[["8GB + 128GB",28999,39999],["12GB + 256GB",32999,43999]]},
+{name:"OnePlus Nord 4 5G",brand:"OnePlus",specs:["6.74\" AMOLED","50MP OIS","5500mAh"],c:["#cb2d3e","#ef473a"],v:[["8GB + 128GB",26999,32999],["12GB + 256GB",30999,37999]]},
+{name:"iQOO Neo 10 5G",brand:"iQOO",specs:["6.78\" AMOLED","50MP OIS","7000mAh"],c:["#141e30","#f5af19"],v:[["8GB + 256GB",31999,38999],["16GB + 512GB",39999,46999]]},
+{name:"Vivo V50 5G",brand:"Vivo",specs:["6.77\" AMOLED","50MP ZEISS","6000mAh"],c:["#41295a","#2f0743"],v:[["8GB + 128GB",31999,39999],["12GB + 512GB",39999,47999]]},
+{name:"Samsung Galaxy S24 FE",brand:"Samsung",specs:["6.7\" AMOLED","50MP OIS","4700mAh"],c:["#3557ff","#8b5cf6"],v:[["8GB + 128GB",37999,59999],["8GB + 256GB",41999,64999]]},
+{name:"OnePlus 13R 5G",brand:"OnePlus",specs:["6.78\" AMOLED","50MP OIS","6000mAh"],c:["#232526","#cb2d3e"],v:[["12GB + 256GB",39999,46999],["16GB + 512GB",44999,51999]]},
+{name:"iPhone 15",brand:"iPhone",specs:["6.1\" Super Retina","48MP","Dynamic Island"],c:["#3a3a3c","#8e8e93"],v:[["128GB",59900,69900],["256GB",69900,79900]]},
+{name:"iPhone 16",brand:"iPhone",specs:["6.1\" Super Retina","48MP Fusion","A18 chip"],c:["#0a84ff","#5e5ce6"],v:[["128GB",69900,79900],["256GB",79900,89900]]},
+{name:"Samsung Galaxy S25",brand:"Samsung",specs:["6.2\" AMOLED 120Hz","50MP","Galaxy AI"],c:["#00e5ff","#3557ff"],v:[["12GB + 128GB",64999,80999],["12GB + 256GB",68999,84999]]},
+{name:"Samsung Galaxy S25 Ultra",brand:"Samsung",specs:["6.9\" AMOLED","200MP","S Pen"],c:["#8b5cf6","#ff4ecd"],v:[["12GB + 256GB",79999,129999],["12GB + 512GB",91999,141999]]}
+];
+var ACCESSORIES=[
+{name:"Premium Back Cover",desc:"Shockproof, model-fit",price:399,mrp:799,icon:'<rect x="7" y="3" width="10" height="18" rx="2.5"/><circle cx="12" cy="7" r="1.6"/>'},
+{name:"Tempered Glass 9H",desc:"Free fitting at shop",price:249,mrp:499,icon:'<rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 17h6"/>'},
+{name:"65W Fast Charger",desc:"Type-C, cable included",price:1199,mrp:1999,icon:'<path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/>'},
+{name:"Braided Type-C Cable",desc:"1.5m, 100W support",price:349,mrp:699,icon:'<path d="M9 3v5a3 3 0 0 0 6 0V3"/><path d="M12 11v10"/>'},
+{name:"Wireless Earbuds Pro",desc:"ANC, 36hr case",price:1999,mrp:3999,icon:'<circle cx="8" cy="9" r="3.2"/><circle cx="16" cy="9" r="3.2"/><path d="M8 12v6M16 12v6"/>'},
+{name:"Smartwatch AMOLED",desc:"BT calling, SpO2",price:2999,mrp:5999,icon:'<rect x="7" y="7" width="10" height="10" rx="3"/><path d="M10 7V3h4v4M10 21v-4h4v4"/>'},
+{name:"20000mAh Power Bank",desc:"22.5W fast charging",price:1499,mrp:2499,icon:'<rect x="3" y="8" width="16" height="9" rx="2"/><path d="M21 11v3M7 11v3M11 11v3"/>'},
+{name:"Camera Lens Protector",desc:"Scratch-proof glass",price:299,mrp:599,icon:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/>'}
+];
+var SECONDHAND=[
+{name:"iPhone 13 · 128GB",grade:"A GRADE",health:89,price:32999,mrp:45999,c:["#3a3a3c","#0a84ff"],note:"Box + bill · 1-month shop warranty*"},
+{name:"OnePlus 11R · 8GB+128GB",grade:"A GRADE",health:91,price:21999,mrp:34999,c:["#cb2d3e","#232526"],note:"Bill available · 1-month shop warranty*"},
+{name:"Samsung Galaxy A54 · 8GB+128GB",grade:"B+ GRADE",health:86,price:16499,mrp:28999,c:["#3557ff","#00e5ff"],note:"Light scratches · 1-month shop warranty*"},
+{name:"Vivo V27 · 8GB+128GB",grade:"B+ GRADE",health:84,price:13999,mrp:24999,c:["#654ea3","#eaafc8"],note:"Bill available · 1-month shop warranty*"}
+];
+var ISSUES=[
+{name:"Screen Replacement (LCD)",lo:1499,hi:2499,time:"45 min – 2 hrs"},
+{name:"Screen Replacement (AMOLED)",lo:3499,hi:6999,time:"1 – 3 hrs"},
+{name:"Battery Replacement",lo:999,hi:1999,time:"45 min"},
+{name:"Charging Port Repair",lo:699,hi:1299,time:"1 hr"},
+{name:"Back Panel / Glass",lo:799,hi:1499,time:"1 – 2 hrs"},
+{name:"Software / Flashing",lo:499,hi:999,time:"1 hr"},
+{name:"Water Damage Service",lo:999,hi:2999,time:"1 – 2 days"},
+{name:"Chip-Level / Dead Phone",lo:1499,hi:4999,time:"1 – 3 days"}
+];
+
+/* ---------- state ---------- */
+var selVariant={},soldOut={},cart={},promo=null;
+var fBrand="All",fBudget="All",fSearch="";
+PHONES.forEach(function(_,i){selVariant[i]=0;});
+
+/* ---------- catalog render ---------- */
+var BRANDS=["All","Samsung","Vivo","Oppo","Realme","Redmi","iPhone","OnePlus","iQOO"];
+var BUDGETS=[["All","All budgets"],["u15","Under ₹15K"],["15-25","₹15K – ₹25K"],["25-40","₹25K – ₹40K"],["40p","₹40K+"]];
+function budgetMatch(p){
+  var min=Math.min.apply(null,p.v.map(function(x){return x[1];}));
+  if(fBudget==="u15")return min<15000;
+  if(fBudget==="15-25")return min>=15000&&min<25000;
+  if(fBudget==="25-40")return min>=25000&&min<40000;
+  if(fBudget==="40p")return min>=40000;
+  return true;
+}
+function renderChips(){
+  document.getElementById("brandChips").innerHTML='<span class="chip-label">Brand</span>'+BRANDS.map(function(b){
+    return '<button class="chip'+(fBrand===b?" on":"")+'" data-brand="'+b+'">'+b+'</button>';}).join("");
+  document.getElementById("budgetChips").innerHTML='<span class="chip-label">Budget</span>'+BUDGETS.map(function(b){
+    return '<button class="chip'+(fBudget===b[0]?" on":"")+'" data-budget="'+b[0]+'">'+b[1]+'</button>';}).join("");
+  document.querySelectorAll("[data-brand]").forEach(function(el){el.onclick=function(){fBrand=el.dataset.brand;renderChips();renderPhones();};});
+  document.querySelectorAll("[data-budget]").forEach(function(el){el.onclick=function(){fBudget=el.dataset.budget;renderChips();renderPhones();};});
+}
+function renderPhones(){
+  var list=PHONES.map(function(p,i){return {p:p,i:i};}).filter(function(x){
+    return (fBrand==="All"||x.p.brand===fBrand)&&budgetMatch(x.p)&&
+      (x.p.name+" "+x.p.brand).toLowerCase().indexOf(fSearch.toLowerCase())>-1;
+  });
+  document.getElementById("resultCount").textContent=list.length+" phones";
+  var grid=document.getElementById("phoneGrid");
+  if(!list.length){grid.innerHTML='<div class="empty">No phone matches this filter.<br>Try another brand or budget — or ask us on WhatsApp, stock keeps changing.</div>';return;}
+  grid.innerHTML=list.map(function(x){
+    var p=x.p,i=x.i,vi=selVariant[i]||0,v=p.v[vi];
+    var off=Math.round((1-v[1]/v[2])*100);
+    var init=p.brand==="iPhone"?"":p.brand.charAt(0);
+    var orderMsg="Hi NovaMobiles, I want to order "+p.name+" ("+v[0]+") at "+inr(v[1])+" (demo price). Please confirm stock.";
+    return '<article class="card">'
+      +(soldOut[p.name]?'<div class="soldout"><span>SOLD OUT</span></div>':"")
+      +'<div class="tagrow"><span class="brandtag">'+esc(p.brand)+'</span><span class="offtag">'+off+'% OFF</span></div>'
+      +'<div class="mini-phone"><div class="mp" data-init="'+init+'" style="background:linear-gradient(165deg,'+p.c[0]+','+p.c[1]+')"></div></div>'
+      +'<h3>'+esc(p.name)+'</h3>'
+      +'<div class="specs">'+p.specs.map(function(s){return '<span class="spec">'+esc(s)+'</span>';}).join("")+'</div>'
+      +'<div class="variants">'+p.v.map(function(vv,j){
+          return '<button class="var'+(j===vi?" on":"")+'" data-var="'+i+':'+j+'">'+esc(vv[0])+'</button>';}).join("")+'</div>'
+      +'<div class="price-row"><span class="price">'+inr(v[1])+'</span><span class="mrp">'+inr(v[2])+'</span></div>'
+      +'<p class="emi-line">EMI <b>'+inr(Math.ceil(v[1]/12))+'/mo</b> × 12 · zero down payment*</p>'
+      +'<div class="card-actions"><button class="addbtn" data-add-phone="'+i+'">Add to Bill</button>'
+      +'<a class="orderbtn" target="_blank" rel="noopener" href="'+waLink(orderMsg)+'">WhatsApp Order</a></div>'
+      +'</article>';
+  }).join("");
+  grid.querySelectorAll("[data-var]").forEach(function(el){el.onclick=function(){
+    var parts=el.dataset.var.split(":");selVariant[parts[0]]=+parts[1];renderPhones();};});
+  grid.querySelectorAll("[data-add-phone]").forEach(function(el){el.onclick=function(){
+    var i=+el.dataset.addPhone,p=PHONES[i],v=p.v[selVariant[i]||0];
+    addToCart(p.name,v[0],v[1]);};});
+}
+document.getElementById("search").addEventListener("input",function(e){fSearch=e.target.value.trim();renderPhones();});
+
+/* ---------- accessories + second hand ---------- */
+function renderAccessories(){
+  document.getElementById("accGrid").innerHTML=ACCESSORIES.map(function(a,i){
+    return '<article class="acc"><div class="icon"><svg viewBox="0 0 24 24">'+a.icon+'</svg></div>'
+      +'<h3>'+esc(a.name)+'</h3><p>'+esc(a.desc)+'</p>'
+      +'<div class="price-row"><span class="price">'+inr(a.price)+'</span><span class="mrp">'+inr(a.mrp)+'</span></div>'
+      +'<button class="addbtn" data-add-acc="'+i+'">Add to Bill</button></article>';
+  }).join("");
+  document.querySelectorAll("[data-add-acc]").forEach(function(el){el.onclick=function(){
+    var a=ACCESSORIES[+el.dataset.addAcc];addToCart(a.name,"Accessory",a.price);};});
+}
+function renderSecondHand(){
+  document.getElementById("shGrid").innerHTML=SECONDHAND.map(function(s,i){
+    var msg="Hi NovaMobiles, I am interested in the second-hand "+s.name+" ("+s.grade+", battery "+s.health+"%) at "+inr(s.price)+" (demo). Is it available?";
+    return '<article class="card sh-card"><span class="grade">'+s.grade+'</span>'
+      +'<div class="tagrow"><span class="brandtag">Pre-owned</span></div>'
+      +'<div class="mini-phone"><div class="mp" data-init="" style="background:linear-gradient(165deg,'+s.c[0]+','+s.c[1]+')"></div></div>'
+      +'<h3>'+esc(s.name)+'</h3>'
+      +'<p class="emi-line">Battery health <b>'+s.health+'%</b></p>'
+      +'<div class="health"><i style="width:'+s.health+'%"></i></div>'
+      +'<p class="emi-line">'+esc(s.note)+'</p>'
+      +'<div class="price-row"><span class="price">'+inr(s.price)+'</span><span class="mrp">'+inr(s.mrp)+'</span></div>'
+      +'<div class="card-actions"><button class="addbtn" data-add-sh="'+i+'">Add to Bill</button>'
+      +'<a class="orderbtn" target="_blank" rel="noopener" href="'+waLink(msg)+'">WhatsApp</a></div></article>';
+  }).join("");
+  document.querySelectorAll("[data-add-sh]").forEach(function(el){el.onclick=function(){
+    var s=SECONDHAND[+el.dataset.addSh];addToCart(s.name,"Second-hand · "+s.grade,s.price);};});
+}
+
+/* ---------- cart / bill ---------- */
+function addToCart(name,detail,price){
+  var key=name+"|"+detail;
+  if(cart[key])cart[key].qty++;else cart[key]={name:name,detail:detail,price:price,qty:1};
+  renderBill();toast("Added to bill: "+name+" ("+detail+")");
+}
+function cartTotals(){
+  var sub=0,count=0;
+  Object.keys(cart).forEach(function(k){sub+=cart[k].price*cart[k].qty;count+=cart[k].qty;});
+  var disc=0;
+  if(promo==="NEWYEAR5")disc=Math.min(Math.round(sub*0.05),2000);
+  if(promo==="STUDENT1000"&&sub>15000)disc=1000;
+  if(promo==="FREEBUDS"&&sub>24999)disc=1299;
+  if(sub===0)disc=0;
+  return {sub:sub,disc:disc,total:sub-disc,count:count};
+}
+function renderBill(){
+  var box=document.getElementById("billItems"),keys=Object.keys(cart);
+  if(!keys.length){
+    box.innerHTML='<div class="empty">Your bill is empty.<br>Add a phone or accessory above and it will appear here with a live total.</div>';
+  }else{
+    box.innerHTML=keys.map(function(k){
+      var it=cart[k];
+      return '<div class="bill-item"><div><h4>'+esc(it.name)+'</h4><p>'+esc(it.detail)+' · '+inr(it.price)+' each</p></div>'
+        +'<div class="qty"><button data-dec="'+esc(k)+'" aria-label="Decrease quantity">−</button><b>'+it.qty+'</b><button data-inc="'+esc(k)+'" aria-label="Increase quantity">+</button></div>'
+        +'<div class="line-total">'+inr(it.price*it.qty)+'</div></div>';
+    }).join("");
+    box.querySelectorAll("[data-inc]").forEach(function(el){el.onclick=function(){cart[el.dataset.inc].qty++;renderBill();};});
+    box.querySelectorAll("[data-dec]").forEach(function(el){el.onclick=function(){
+      var k=el.dataset.dec;cart[k].qty--;if(cart[k].qty<1)delete cart[k];renderBill();};});
+  }
+  var t=cartTotals();
+  document.getElementById("sumSub").textContent=inr(t.sub);
+  document.getElementById("sumDiscRow").style.display=t.disc?"flex":"none";
+  document.getElementById("sumDiscLabel").textContent="Promo "+(promo||"")+" discount";
+  document.getElementById("sumDisc").textContent="−"+inr(t.disc);
+  document.getElementById("sumEmi").textContent=inr(Math.ceil(t.total/12))+"/mo";
+  document.getElementById("sumTotal").textContent=inr(t.total);
+  document.getElementById("stickyTotal").textContent=inr(t.total);
+  document.getElementById("stickyCount").textContent="· "+t.count+(t.count===1?" item":" items");
+}
+function applyPromo(code){
+  code=(code||"").trim().toUpperCase();
+  var msg=document.getElementById("promoMsg"),t=cartTotals();
+  if(!code){msg.textContent="Enter a promo code first.";msg.style.color="var(--pink)";return;}
+  if(["NEWYEAR5","STUDENT1000","FREEBUDS"].indexOf(code)<0){
+    promo=null;msg.textContent="✕ "+code+" is not a valid promo code.";msg.style.color="var(--pink)";renderBill();return;
+  }
+  if(code==="STUDENT1000"&&t.sub<=15000){promo=null;msg.textContent="✕ STUDENT1000 needs a bill above ₹15,000.";msg.style.color="var(--pink)";renderBill();return;}
+  if(code==="FREEBUDS"&&t.sub<=24999){promo=null;msg.textContent="✕ FREEBUDS needs a bill above ₹24,999.";msg.style.color="var(--pink)";renderBill();return;}
+  promo=code;renderBill();
+  msg.textContent="✓ "+code+" applied — you save "+inr(cartTotals().disc)+".";msg.style.color="var(--lime)";
+}
+document.getElementById("promoApply").onclick=function(){applyPromo(document.getElementById("promoInput").value);};
+document.querySelectorAll("[data-promo]").forEach(function(el){el.onclick=function(){
+  document.getElementById("promoInput").value=el.dataset.promo;applyPromo(el.dataset.promo);};});
+function billMessage(){
+  var keys=Object.keys(cart),t=cartTotals();
+  if(!keys.length)return null;
+  var lines=["Hi NovaMobiles Gurdaspur, I want to order:",""];
+  keys.forEach(function(k){var it=cart[k];
+    lines.push("• "+it.name+" ("+it.detail+") × "+it.qty+" = "+inr(it.price*it.qty));});
+  lines.push("","Subtotal: "+inr(t.sub));
+  if(t.disc)lines.push("Promo "+promo+": −"+inr(t.disc));
+  lines.push("Total: "+inr(t.total)+" (demo prices)");
+  lines.push("EMI option: "+inr(Math.ceil(t.total/12))+"/month × 12");
+  lines.push("","Please confirm stock and final price. I can pay a UPI token advance after your confirmation.");
+  return lines.join("\n");
+}
+function sendBill(){
+  var m=billMessage();
+  if(!m){toast("Your bill is empty — add a phone first.");document.getElementById("phones").scrollIntoView({behavior:"smooth"});return;}
+  window.open(waLink(m),"_blank");
+}
+document.getElementById("billWhats").onclick=sendBill;
+document.getElementById("stickyWhats").onclick=sendBill;
+
+/* ---------- EMI calculator ---------- */
+var tenure=12;
+function renderTenures(){
+  document.getElementById("tenures").innerHTML=[3,6,9,12,18,24].map(function(m){
+    return '<button class="chip'+(tenure===m?" on":"")+'" data-tenure="'+m+'">'+m+' months</button>';}).join("");
+  document.querySelectorAll("[data-tenure]").forEach(function(el){el.onclick=function(){tenure=+el.dataset.tenure;renderTenures();calcEmi();};});
+}
+function calcEmi(){
+  var price=+document.getElementById("emiPrice").value;
+  var downEl=document.getElementById("emiDown");
+  if(+downEl.value>price)downEl.value=price;
+  var down=+downEl.value,loan=Math.max(price-down,0),monthly=Math.ceil(loan/tenure);
+  document.getElementById("emiPriceOut").textContent=inr(price);
+  document.getElementById("emiDownOut").textContent=down===0?"₹0 (zero down*)":inr(down);
+  document.getElementById("emiMonthly").textContent=inr(monthly)+"/mo";
+  document.getElementById("emiLoan").textContent=inr(loan);
+  document.getElementById("emiTotal").textContent=inr(price)+" (last EMI adjusted)";
+}
+document.getElementById("emiPrice").addEventListener("input",calcEmi);
+document.getElementById("emiDown").addEventListener("input",calcEmi);
+
+/* ---------- exchange estimator ---------- */
+function calcExchange(){
+  var seg=document.getElementById("exSegment").value;
+  var age=+document.getElementById("exAge").value;
+  var cond=+document.getElementById("exCond").value;
+  var base={budget:11000,mid:22000,premium:42000,flagship:75000}[seg];
+  var ageFactor=age<1?0.72:age<2?0.5:age<3?0.34:0.2;
+  var mid=base*ageFactor*cond;
+  var lo=Math.max(Math.round(mid*0.85/100)*100,500),hi=Math.round(mid*1.15/100)*100;
+  var bonus=seg==="flagship"||seg==="premium"?2000:1000;
+  document.getElementById("exValue").textContent=inr(lo)+" – "+inr(hi);
+  document.getElementById("exBonus").textContent="+"+inr(bonus);
+  document.getElementById("exTotal").textContent=inr(lo+bonus)+" – "+inr(hi+bonus);
+  return {lo:lo,hi:hi,bonus:bonus};
+}
+["exBrand","exSegment","exAge","exCond"].forEach(function(id){
+  document.getElementById(id).addEventListener("change",calcExchange);});
+document.getElementById("exWhats").onclick=function(){
+  var r=calcExchange();
+  var brand=document.getElementById("exBrand").value;
+  var condTxt=document.getElementById("exCond").selectedOptions[0].text;
+  var ageTxt=document.getElementById("exAge").selectedOptions[0].text;
+  var msg="Hi NovaMobiles, I want to exchange my old "+brand+" phone ("+ageTxt+", "+condTxt+").\nWebsite estimate: "+inr(r.lo)+" – "+inr(r.hi)+" + "+inr(r.bonus)+" bonus.\nPlease confirm after checking.";
+  window.open(waLink(msg),"_blank");
+};
+
+/* ---------- repair booking ---------- */
+var selIssue=0,selSlot="11:00 AM";
+function renderIssues(){
+  document.getElementById("issueGrid").innerHTML=ISSUES.map(function(s,i){
+    return '<button class="issue'+(selIssue===i?" on":"")+'" data-issue="'+i+'"><b>'+esc(s.name)+'</b><span>'+inr(s.lo)+" – "+inr(s.hi)+'</span></button>';}).join("");
+  document.querySelectorAll("[data-issue]").forEach(function(el){el.onclick=function(){selIssue=+el.dataset.issue;renderIssues();};});
+  var s=ISSUES[selIssue];
+  document.getElementById("repEstimate").textContent=inr(s.lo)+" – "+inr(s.hi);
+  document.getElementById("repIssueName").textContent=s.name;
+  document.getElementById("repTime").textContent=s.time;
+}
+function renderSlots(){
+  var slots=["10:30 AM","11:00 AM","12:30 PM","2:00 PM","4:00 PM","5:30 PM","7:00 PM","8:00 PM"];
+  document.getElementById("slotChips").innerHTML=slots.map(function(s){
+    return '<button class="chip'+(selSlot===s?" on":"")+'" data-slot="'+s+'">'+s+'</button>';}).join("");
+  document.querySelectorAll("[data-slot]").forEach(function(el){el.onclick=function(){selSlot=el.dataset.slot;renderSlots();};});
+}
+(function(){
+  var d=new Date();d.setDate(d.getDate()+1);
+  var el=document.getElementById("repDate");
+  el.min=new Date().toISOString().slice(0,10);
+  el.value=d.toISOString().slice(0,10);
+})();
+document.getElementById("repWhats").onclick=function(){
+  var s=ISSUES[selIssue];
+  var brand=document.getElementById("repBrand").value;
+  var model=document.getElementById("repModel").value.trim();
+  var date=document.getElementById("repDate").value;
+  var name=document.getElementById("repName").value.trim();
+  var phone=document.getElementById("repPhone").value.trim();
+  if(!model){toast("Please enter your phone model for repair.");document.getElementById("repModel").focus();return;}
+  if(phone&&phone.replace(/\D/g,"").length<10){toast("Please enter a valid 10-digit mobile number.");document.getElementById("repPhone").focus();return;}
+  var dateTxt=date?new Date(date+"T00:00:00").toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short",year:"numeric"}):"Not selected";
+  var lines=["Hi NovaMobiles, I want to book a repair:","",
+    "Phone: "+brand+" "+model,
+    "Issue: "+s.name,
+    "Website estimate: "+inr(s.lo)+" – "+inr(s.hi),
+    "Slot: "+dateTxt+" at "+selSlot];
+  if(name)lines.push("Name: "+name);
+  if(phone)lines.push("Mobile: "+phone);
+  lines.push("","Please confirm part availability and exact quote.");
+  window.open(waLink(lines.join("\n")),"_blank");
+};
+
+/* ---------- countdown + phone clock ---------- */
+function saleEnd(){
+  var end=new Date("2027-01-05T23:59:59");
+  while(end<new Date())end.setDate(end.getDate()+7);
+  return end;
+}
+var END=saleEnd();
+function tick(){
+  var diff=Math.max(END-new Date(),0);
+  var d=Math.floor(diff/864e5),h=Math.floor(diff/36e5)%24,m=Math.floor(diff/6e4)%60,s=Math.floor(diff/1e3)%60;
+  function pad(n){return (n<10?"0":"")+n;}
+  document.getElementById("cdD").textContent=pad(d);
+  document.getElementById("cdH").textContent=pad(h);
+  document.getElementById("cdM").textContent=pad(m);
+  document.getElementById("cdS").textContent=pad(s);
+  var now=new Date();
+  document.getElementById("phoneClock").textContent=now.toLocaleTimeString("en-IN",{hour:"numeric",minute:"2-digit",hour12:false});
+  document.getElementById("phoneDate").textContent=now.toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short"})+" · Gurdaspur";
+}
+setInterval(tick,1000);tick();
+
+/* ---------- hours / open now ---------- */
+(function(){
+  var days=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  var today=new Date().getDay(),now=new Date(),mins=now.getHours()*60+now.getMinutes();
+  var open=mins>=600&&mins<1260;
+  var pill=document.getElementById("openPill");
+  pill.className="open-pill "+(open?"open":"closed");
+  pill.textContent=open?"● Open now · Closes 9:00 PM":"● Closed now · Opens 10:00 AM";
+  document.getElementById("hoursList").innerHTML=days.map(function(d,i){
+    return '<div class="'+(i===today?"today":"")+'"><span>'+d+(i===today?" (today)":"")+'</span><span>10:00 AM – 9:00 PM</span></div>';
+  }).join("");
+})();
+
+/* ---------- overlays / owner panel ---------- */
+function openOverlay(id){document.getElementById(id).classList.add("show");}
+function closeOverlays(){document.querySelectorAll(".overlay").forEach(function(o){o.classList.remove("show");});}
+document.getElementById("ownerCard").onclick=function(){openOverlay("ownerOverlay");};
+document.getElementById("ownerPanelBtn").onclick=function(){refreshPanelSold();openOverlay("panelOverlay");};
+document.querySelectorAll("[data-close]").forEach(function(el){el.onclick=closeOverlays;});
+document.querySelectorAll(".overlay").forEach(function(o){o.addEventListener("click",function(e){if(e.target===o)closeOverlays();});});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeOverlays();});
+function refreshPanelSold(){
+  document.getElementById("panelSold").innerHTML=PHONES.map(function(p){
+    return '<option value="'+esc(p.name)+'">'+esc(p.name)+(soldOut[p.name]?" (sold out)":"")+'</option>';}).join("");
+}
+document.getElementById("panelOfferBtn").onclick=function(){
+  var v=document.getElementById("panelOffer").value.trim();
+  if(!v){toast("Type the new offer text first.");return;}
+  document.getElementById("offerText").innerHTML="🎉 <b>"+esc(v)+"</b>";
+  toast("Offer banner updated for this session.");
+};
+document.getElementById("panelSoldBtn").onclick=function(){
+  var name=document.getElementById("panelSold").value;
+  soldOut[name]=!soldOut[name];
+  renderPhones();refreshPanelSold();
+  toast(name+(soldOut[name]?" marked sold out.":" is back in stock."));
+};
+document.getElementById("panelAddBtn").onclick=function(){
+  var name=document.getElementById("panelName").value.trim();
+  var brand=document.getElementById("panelBrand").value;
+  var price=parseInt(document.getElementById("panelPrice").value.replace(/\D/g,""),10);
+  var variant=document.getElementById("panelVariant").value.trim()||"Standard";
+  if(!name||!price){toast("Enter phone name and price to add it.");return;}
+  PHONES.unshift({name:name,brand:brand,specs:["New arrival","Shop stock"],c:["#00e5ff","#8b5cf6"],v:[[variant,price,Math.round(price*1.25)]]});
+  var shifted={};Object.keys(selVariant).forEach(function(k){shifted[+k+1]=selVariant[k];});
+  selVariant=shifted;selVariant[0]=0;
+  fBrand="All";fBudget="All";fSearch="";document.getElementById("search").value="";
+  renderChips();renderPhones();refreshPanelSold();closeOverlays();
+  toast(name+" added to catalog at "+inr(price)+".");
+  document.getElementById("phones").scrollIntoView({behavior:"smooth"});
+};
+document.getElementById("panelCsvBtn").onclick=function(){
+  var keys=Object.keys(cart);
+  if(!keys.length){toast("Bill is empty — nothing to download.");return;}
+  var t=cartTotals();
+  var rows=[["Item","Detail","Price","Qty","Line Total"]];
+  keys.forEach(function(k){var it=cart[k];rows.push([it.name,it.detail,it.price,it.qty,it.price*it.qty]);});
+  rows.push(["Subtotal","","","",t.sub]);
+  if(t.disc)rows.push(["Promo "+promo,"","","",-t.disc]);
+  rows.push(["Total","","","",t.total]);
+  var csv=rows.map(function(r){return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"';}).join(",");}).join("\n");
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));
+  a.download="novamobiles-bill.csv";a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+  toast("Bill CSV downloaded.");
+};
+
+/* ---------- init ---------- */
+renderChips();renderPhones();renderAccessories();renderSecondHand();
+renderTenures();calcEmi();calcExchange();renderIssues();renderSlots();renderBill();
+</script>
+</body>
+</html>
