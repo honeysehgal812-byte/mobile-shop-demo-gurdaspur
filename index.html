@@ -4,16 +4,39 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="icon" href="data:,">
-<title>NovaMobiles Gurdaspur — Phones, EMI, Exchange & Repair</title>
-<meta name="description" content="Demo mobile shop website for Gurdaspur: latest phones with live EMI prices, exchange estimator, accessories, second-hand phones and repair booking on WhatsApp.">
+<title>NovaMobiles Gurdaspur — Mobile Phones, EMI, Exchange & Repair in Gurdaspur</title>
+<meta name="description" content="NovaMobiles Gurdaspur (demo): latest mobile phones with EMI prices, old-phone exchange estimate, accessories, checked second-hand phones and repair booking on WhatsApp in Gurdaspur, Punjab.">
+<meta name="keywords" content="mobile shop Gurdaspur, buy phone Gurdaspur, phone EMI Gurdaspur, mobile exchange Gurdaspur, mobile repair Gurdaspur, second hand phone Gurdaspur">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#090a0b">
+<!-- Replace the placeholder domain + og-image.jpg with the live domain and a 1200x630 shop photo at go-live, so WhatsApp/Facebook link previews show correctly. -->
+<link rel="canonical" href="https://your-domain.example/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NovaMobiles Gurdaspur">
+<meta property="og:title" content="NovaMobiles Gurdaspur — Phones, EMI, Exchange & Repair">
+<meta property="og:description" content="Latest phones with live EMI prices, exchange estimate and repair booking on WhatsApp. Demo prices — final rate confirmed by the shop.">
+<meta property="og:url" content="https://your-domain.example/">
+<meta property="og:image" content="https://your-domain.example/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NovaMobiles mobile phone shop in Gurdaspur, Punjab">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NovaMobiles Gurdaspur — Phones, EMI, Exchange & Repair">
+<meta name="twitter:description" content="Latest phones, EMI, exchange and repair booking on WhatsApp in Gurdaspur, Punjab.">
+<meta name="twitter:image" content="https://your-domain.example/og-image.jpg">
+<meta name="twitter:image:alt" content="NovaMobiles mobile phone shop in Gurdaspur, Punjab">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobilePhoneStore","name":"NovaMobiles Gurdaspur","description":"Demo placeholder — replace with the registered business name, address and live domain before go-live. Mobile phones, EMI, exchange, accessories, second-hand phones and repair in Gurdaspur, Punjab.","url":"https://your-domain.example/","telephone":"+91-98766-25388","priceRange":"₹₹","currenciesAccepted":"INR","address":{"@type":"PostalAddress","streetAddress":"[Replace: Shop No., Main Market Road, Near Bus Stand]","addressLocality":"Gurdaspur","addressRegion":"Punjab","postalCode":"143521","addressCountry":"IN"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"21:00"},"contactPoint":{"@type":"ContactPoint","telephone":"+91-98766-25388","contactType":"customer support and grievance (placeholder — replace with grievance officer details)","areaServed":"Gurdaspur","availableLanguage":["en","hi","pa"]}}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#05050f;--panel:#0e0e26;--panel2:#131332;--ink:#f2f4ff;--muted:#a7add6;--faint:#6f76a8;--cyan:#00e5ff;--violet:#8b5cf6;--pink:#ff4ecd;--lime:#a3ff5e;--amber:#ffc857;--line:rgba(0,229,255,.16);--line2:rgba(139,92,246,.35);--grad:linear-gradient(92deg,var(--cyan),var(--violet) 55%,var(--pink));--r:18px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.55;overflow-x:hidden;padding-bottom:92px}
+body{background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,sans-serif;line-height:1.55;overflow-x:hidden;padding-bottom:92px}
 body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(700px 420px at 85% -5%,rgba(139,92,246,.30),transparent 60%),radial-gradient(640px 420px at -10% 22%,rgba(0,229,255,.16),transparent 60%),radial-gradient(560px 380px at 110% 68%,rgba(255,78,205,.12),transparent 60%),linear-gradient(180deg,#070716,#05050f 40%,#08081c)}
 body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;background-image:linear-gradient(rgba(0,229,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(0,229,255,.045) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,#000,transparent 55%)}
 a{color:inherit;text-decoration:none}
@@ -23,14 +46,14 @@ button{font:inherit;cursor:pointer;color:inherit}
 .offerbar{background:linear-gradient(90deg,#062a3a,#1b0f3d 55%,#33002a);border-bottom:1px solid var(--line2);font-size:.86rem}
 .offerbar .wrap{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center;padding-top:9px;padding-bottom:9px;text-align:center}
 .offerbar b{color:var(--cyan)}
-.countdown{display:inline-flex;gap:5px;align-items:center;font-family:"JetBrains Mono",monospace;font-weight:800}
+.countdown{display:inline-flex;gap:5px;align-items:center;font-family:"IBM Plex Mono",monospace;font-weight:800}
 .countdown span{background:rgba(0,229,255,.12);border:1px solid var(--line);border-radius:7px;padding:1px 7px;min-width:38px;text-align:center}
 .countdown small{color:var(--muted);font-weight:500}
 header{position:sticky;top:0;z-index:60;background:rgba(6,6,20,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;gap:14px;padding:12px 18px}
 .logo{display:flex;align-items:center;gap:11px;min-height:44px}
-.logo-mark{width:42px;height:42px;border-radius:12px;background:var(--grad);display:grid;place-items:center;font-family:Orbitron,sans-serif;font-weight:900;font-size:1.15rem;color:#05050f;box-shadow:0 0 22px rgba(0,229,255,.45)}
-.logo b{font-family:Orbitron,sans-serif;font-size:1.02rem;letter-spacing:.04em;display:block;line-height:1.1}
+.logo-mark{width:42px;height:42px;border-radius:12px;background:var(--grad);display:grid;place-items:center;font-family:Archivo,sans-serif;font-weight:900;font-size:1.15rem;color:#05050f;box-shadow:0 0 22px rgba(0,229,255,.45)}
+.logo b{font-family:Archivo,sans-serif;font-size:1.02rem;letter-spacing:.04em;display:block;line-height:1.1}
 .logo small{color:var(--cyan);font-size:.68rem;letter-spacing:.28em;text-transform:uppercase}
 .navlinks{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
 .navlinks a{padding:10px 11px;border-radius:10px;color:var(--muted);font-size:.92rem;font-weight:600;min-height:40px;display:inline-flex;align-items:center}
@@ -43,7 +66,7 @@ header{position:sticky;top:0;z-index:60;background:rgba(6,6,20,.88);backdrop-fil
 .eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line2);background:rgba(139,92,246,.12);border-radius:999px;padding:6px 14px;font-size:.8rem;font-weight:700;letter-spacing:.06em;color:#d8ccff}
 .eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 10px var(--lime);animation:pulse 1.8s infinite}
 @keyframes pulse{50%{opacity:.35}}
-h1{font-family:Orbitron,sans-serif;font-size:clamp(2rem,6vw,3.55rem);line-height:1.12;font-weight:900;margin:18px 0 14px}
+h1{font-family:Archivo,sans-serif;font-size:clamp(2rem,6vw,3.55rem);line-height:1.12;font-weight:900;margin:18px 0 14px}
 .hero p.lead{color:var(--muted);font-size:1.06rem;max-width:34rem}
 .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 26px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:14px;padding:14px 22px;font-weight:800;min-height:50px;border:1px solid transparent;transition:transform .15s}
@@ -54,11 +77,11 @@ h1{font-family:Orbitron,sans-serif;font-size:clamp(2rem,6vw,3.55rem);line-height
 .hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:560px}
 @media(max-width:560px){.hero-stats{grid-template-columns:repeat(2,1fr)}}
 .stat{background:rgba(19,19,50,.72);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-.stat b{font-family:"JetBrains Mono",monospace;font-size:1.15rem;color:var(--cyan);display:block}
+.stat b{font-family:"IBM Plex Mono",monospace;font-size:1.15rem;color:var(--cyan);display:block}
 .stat span{color:var(--muted);font-size:.78rem}
 .owner{margin-top:26px;display:flex;gap:16px;align-items:center;width:100%;text-align:left;background:linear-gradient(120deg,rgba(0,229,255,.10),rgba(139,92,246,.14));border:1px solid var(--line2);border-radius:var(--r);padding:16px 18px}
 .owner:hover{border-color:var(--cyan)}
-.avatar{width:62px;height:62px;flex:0 0 62px;border-radius:50%;background:conic-gradient(from 210deg,var(--cyan),var(--violet),var(--pink),var(--cyan));display:grid;place-items:center;font-family:Orbitron,sans-serif;font-weight:900;font-size:1.25rem;color:#05050f;box-shadow:0 0 24px rgba(139,92,246,.55)}
+.avatar{width:62px;height:62px;flex:0 0 62px;border-radius:50%;background:conic-gradient(from 210deg,var(--cyan),var(--violet),var(--pink),var(--cyan));display:grid;place-items:center;font-family:Archivo,sans-serif;font-weight:900;font-size:1.25rem;color:#05050f;box-shadow:0 0 24px rgba(139,92,246,.55)}
 .owner h3{font-size:1.05rem}
 .owner p{color:var(--muted);font-size:.88rem}
 .owner .tap{margin-left:auto;color:var(--cyan);font-weight:800;font-size:.85rem;white-space:nowrap}
@@ -73,26 +96,26 @@ h1{font-family:Orbitron,sans-serif;font-size:clamp(2rem,6vw,3.55rem);line-height
 .bigphone{position:relative;width:228px;height:462px;border-radius:38px;background:#0b0b22;border:3px solid #2b2b5e;box-shadow:0 30px 80px rgba(0,0,0,.7),0 0 60px rgba(0,229,255,.35);overflow:hidden;transform:rotate(-4deg)}
 .bigphone .screen{position:absolute;inset:9px;border-radius:30px;background:linear-gradient(165deg,#00e5ff,#3557ff 34%,#8b5cf6 62%,#ff4ecd);padding:20px 16px;color:#fff}
 .bigphone .notch{width:74px;height:20px;background:#05050f;border-radius:12px;margin:0 auto 18px}
-.bigphone .clock{font-family:Orbitron,sans-serif;font-size:2rem;font-weight:800;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.bigphone .clock{font-family:Archivo,sans-serif;font-size:2rem;font-weight:800;text-shadow:0 2px 14px rgba(0,0,0,.35)}
 .bigphone .date{font-size:.8rem;opacity:.92}
 .screen-card{background:rgba(5,5,20,.42);border:1px solid rgba(255,255,255,.35);border-radius:16px;padding:12px 14px;margin-top:16px}
 .screen-card small{letter-spacing:.14em;text-transform:uppercase;font-size:.64rem;opacity:.88}
-.screen-card b{font-family:"JetBrains Mono",monospace;font-size:1.3rem;display:block}
+.screen-card b{font-family:"IBM Plex Mono",monospace;font-size:1.3rem;display:block}
 .screen-card span{font-size:.8rem;opacity:.94}
 .float-chip{position:absolute;background:rgba(14,14,38,.94);border:1px solid var(--line2);border-radius:14px;padding:10px 14px;font-size:.82rem;font-weight:700;box-shadow:0 14px 34px rgba(0,0,0,.55);z-index:2}
-.float-chip b{color:var(--cyan);font-family:"JetBrains Mono",monospace}
+.float-chip b{color:var(--cyan);font-family:"IBM Plex Mono",monospace}
 .fc1{top:34px;left:0}.fc2{bottom:52px;right:0}.fc3{top:46%;right:-4px}
 @media(max-width:520px){.fc3{display:none}.ring.r2{width:360px;height:360px}.ring.r1{width:320px;height:320px}}
 section{padding:52px 0 8px;scroll-margin-top:80px}
 .sec-head{display:flex;flex-wrap:wrap;align-items:end;gap:10px 20px;margin-bottom:22px}
-.sec-head h2{font-family:Orbitron,sans-serif;font-size:clamp(1.45rem,4vw,2.1rem);font-weight:800;line-height:1.2}
+.sec-head h2{font-family:Archivo,sans-serif;font-size:clamp(1.45rem,4vw,2.1rem);font-weight:800;line-height:1.2}
 .sec-head p{color:var(--muted);max-width:38rem}
-.sec-tag{font-family:"JetBrains Mono",monospace;color:var(--cyan);font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;display:block;margin-bottom:6px}
+.sec-tag{font-family:"IBM Plex Mono",monospace;color:var(--cyan);font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;display:block;margin-bottom:6px}
 .demo-note{font-size:.82rem;color:var(--amber);border:1px dashed rgba(255,200,87,.5);border-radius:10px;padding:7px 12px;background:rgba(255,200,87,.06)}
 .filters{background:rgba(14,14,38,.85);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-bottom:20px}
 .searchrow{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
 .searchrow input{flex:1;min-width:200px;background:#08081c;border:1px solid var(--line2);border-radius:12px;color:#fff;padding:13px 16px;font:inherit;min-height:48px}
-.resultcount{align-self:center;color:var(--muted);font-family:"JetBrains Mono",monospace;font-size:.85rem}
+.resultcount{align-self:center;color:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:.85rem}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips+.chips{margin-top:10px}
 .chip{background:#0a0a24;border:1px solid var(--line2);border-radius:999px;padding:9px 16px;font-weight:700;font-size:.88rem;min-height:40px;color:var(--muted)}
@@ -106,12 +129,12 @@ section{padding:52px 0 8px;scroll-margin-top:80px}
 .card::before{content:"";position:absolute;inset:0 0 auto;height:2px;background:var(--grad)}
 .card:hover{border-color:var(--line2);box-shadow:0 16px 40px rgba(0,0,0,.5),0 0 24px rgba(139,92,246,.18)}
 .tagrow{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.brandtag{font-family:"JetBrains Mono",monospace;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan)}
+.brandtag{font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan)}
 .offtag{background:rgba(163,255,94,.14);color:var(--lime);border:1px solid rgba(163,255,94,.4);font-size:.72rem;font-weight:800;border-radius:999px;padding:2px 9px}
 .mini-phone{height:150px;display:grid;place-items:center;background:radial-gradient(180px 110px at 50% 60%,rgba(139,92,246,.30),transparent 70%)}
 .mp{width:66px;height:134px;border-radius:14px;border:2.5px solid #34346e;position:relative;box-shadow:0 14px 30px rgba(0,0,0,.6),0 0 22px rgba(0,229,255,.22);overflow:hidden}
 .mp::before{content:"";position:absolute;top:5px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#05050f;box-shadow:0 0 0 1.5px rgba(255,255,255,.35)}
-.mp::after{content:attr(data-init);position:absolute;inset:auto 0 10px;text-align:center;font-family:Orbitron,sans-serif;font-weight:800;font-size:.95rem;color:rgba(255,255,255,.94);text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.mp::after{content:attr(data-init);position:absolute;inset:auto 0 10px;text-align:center;font-family:Archivo,sans-serif;font-weight:800;font-size:.95rem;color:rgba(255,255,255,.94);text-shadow:0 1px 8px rgba(0,0,0,.5)}
 .card h3{font-size:1.02rem;line-height:1.3}
 .specs{display:flex;flex-wrap:wrap;gap:5px}
 .spec{font-size:.7rem;color:#c9d4ff;background:rgba(0,229,255,.08);border:1px solid var(--line);border-radius:7px;padding:2.5px 8px;font-weight:600}
@@ -119,33 +142,33 @@ section{padding:52px 0 8px;scroll-margin-top:80px}
 .var{background:#08081c;border:1px solid var(--line2);color:var(--muted);border-radius:9px;padding:7px 10px;font-size:.78rem;font-weight:700;min-height:36px}
 .var.on{background:rgba(0,229,255,.16);color:#fff;border-color:var(--cyan);box-shadow:0 0 12px rgba(0,229,255,.35)}
 .price-row{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin-top:auto}
-.price{font-family:"JetBrains Mono",monospace;font-size:1.3rem;font-weight:800}
-.mrp{color:var(--faint);text-decoration:line-through;font-family:"JetBrains Mono",monospace;font-size:.86rem}
+.price{font-family:"IBM Plex Mono",monospace;font-size:1.3rem;font-weight:800}
+.mrp{color:var(--faint);text-decoration:line-through;font-family:"IBM Plex Mono",monospace;font-size:.86rem}
 .emi-line{font-size:.84rem;color:var(--muted)}
-.emi-line b{color:var(--cyan);font-family:"JetBrains Mono",monospace}
+.emi-line b{color:var(--cyan);font-family:"IBM Plex Mono",monospace}
 .card-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .addbtn{background:var(--grad);border:none;color:#05050f;font-weight:800;border-radius:11px;padding:12px 6px;min-height:46px}
 .orderbtn{background:rgba(34,197,94,.14);border:1px solid rgba(34,197,94,.55);color:#7dffa8;font-weight:800;border-radius:11px;padding:12px 6px;min-height:46px;display:inline-flex;align-items:center;justify-content:center}
 .soldout{position:absolute;inset:0;background:rgba(5,5,16,.8);display:grid;place-items:center;z-index:3}
-.soldout span{font-family:Orbitron,sans-serif;font-weight:800;letter-spacing:.14em;border:2px solid var(--pink);color:var(--pink);padding:8px 18px;border-radius:12px;transform:rotate(-6deg)}
+.soldout span{font-family:Archivo,sans-serif;font-weight:800;letter-spacing:.14em;border:2px solid var(--pink);color:var(--pink);padding:8px 18px;border-radius:12px;transform:rotate(-6deg)}
 .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:44px 16px;border:1px dashed var(--line2);border-radius:var(--r)}
 .tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media(max-width:900px){.tool-grid{grid-template-columns:1fr}}
 .tool{background:linear-gradient(165deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--r);padding:22px}
-.tool h3{font-family:Orbitron,sans-serif;font-size:1.12rem;margin-bottom:6px}
+.tool h3{font-family:Archivo,sans-serif;font-size:1.12rem;margin-bottom:6px}
 .tool>p{color:var(--muted);font-size:.92rem;margin-bottom:16px}
 .field{margin-bottom:16px}
 .field label{display:flex;justify-content:space-between;font-weight:700;font-size:.9rem;margin-bottom:8px;gap:10px}
-.field label output{font-family:"JetBrains Mono",monospace;color:var(--cyan)}
+.field label output{font-family:"IBM Plex Mono",monospace;color:var(--cyan)}
 input[type=range]{width:100%;accent-color:var(--cyan);height:36px}
 select,input[type=text],input[type=tel],input[type=date]{width:100%;background:#08081c;border:1px solid var(--line2);border-radius:12px;color:#fff;padding:12px 14px;font:inherit;min-height:48px}
 select:focus,input:focus{outline:2px solid var(--cyan);outline-offset:1px}
 .tenures{display:flex;flex-wrap:wrap;gap:8px}
 .result-box{background:#07071a;border:1px solid var(--line2);border-radius:14px;padding:16px;margin-top:6px}
-.result-box .big{font-family:"JetBrains Mono",monospace;font-size:clamp(1.45rem,5vw,1.9rem);font-weight:800;color:var(--cyan)}
+.result-box .big{font-family:"IBM Plex Mono",monospace;font-size:clamp(1.45rem,5vw,1.9rem);font-weight:800;color:var(--cyan)}
 .result-box .rows{display:grid;gap:5px;margin-top:10px;font-size:.9rem;color:var(--muted)}
 .result-box .rows div{display:flex;justify-content:space-between;gap:12px}
-.result-box .rows b{color:#fff;font-family:"JetBrains Mono",monospace;text-align:right}
+.result-box .rows b{color:#fff;font-family:"IBM Plex Mono",monospace;text-align:right}
 .fine{font-size:.8rem;color:var(--faint);margin-top:12px}
 .partners{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
 .partner{border:1px solid var(--line);border-radius:9px;padding:6px 12px;font-size:.8rem;font-weight:700;color:#cfe9ff;background:rgba(0,229,255,.05)}
@@ -167,14 +190,14 @@ select:focus,input:focus{outline:2px solid var(--cyan);outline-offset:1px}
 @media(max-width:480px){.issue-grid{grid-template-columns:1fr}}
 .issue{text-align:left;background:#0a0a24;border:1px solid var(--line2);border-radius:13px;padding:13px 15px;min-height:56px}
 .issue b{display:block;font-size:.94rem}
-.issue span{color:var(--muted);font-size:.8rem;font-family:"JetBrains Mono",monospace}
+.issue span{color:var(--muted);font-size:.8rem;font-family:"IBM Plex Mono",monospace}
 .issue.on{border-color:var(--cyan);background:rgba(0,229,255,.12);box-shadow:0 0 16px rgba(0,229,255,.3)}
 .slotchips{display:flex;flex-wrap:wrap;gap:8px}
 .form2{display:grid;grid-template-columns:1fr 1fr;gap:11px}
 @media(max-width:560px){.form2{grid-template-columns:1fr}}
 .strip{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
 .strip span{flex:1;min-width:150px;text-align:center;border:1px solid var(--line);background:rgba(0,229,255,.05);border-radius:13px;padding:13px 10px;font-weight:700;font-size:.88rem}
-.strip span b{color:var(--cyan);display:block;font-family:Orbitron,sans-serif;font-size:.82rem;margin-bottom:3px}
+.strip span b{color:var(--cyan);display:block;font-family:Archivo,sans-serif;font-size:.82rem;margin-bottom:3px}
 .bill-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;align-items:start}
 @media(max-width:900px){.bill-grid{grid-template-columns:1fr}}
 .bill-items{display:grid;gap:10px}
@@ -183,22 +206,22 @@ select:focus,input:focus{outline:2px solid var(--cyan);outline-offset:1px}
 .bill-item p{color:var(--muted);font-size:.8rem}
 .qty{display:flex;align-items:center;gap:4px;margin-left:auto}
 .qty button{width:38px;height:38px;border-radius:10px;background:#0a0a24;border:1px solid var(--line2);font-size:1.05rem;font-weight:800}
-.qty b{min-width:26px;text-align:center;font-family:"JetBrains Mono",monospace}
-.line-total{font-family:"JetBrains Mono",monospace;font-weight:800;min-width:84px;text-align:right}
+.qty b{min-width:26px;text-align:center;font-family:"IBM Plex Mono",monospace}
+.line-total{font-family:"IBM Plex Mono",monospace;font-weight:800;min-width:84px;text-align:right}
 @media(max-width:560px){.line-total{display:none}}
 .summary{background:linear-gradient(165deg,#15153c,#0c0c26);border:1px solid var(--line2);border-radius:var(--r);padding:22px;position:sticky;top:84px}
 @media(max-width:900px){.summary{position:static}}
-.summary h3{font-family:Orbitron,sans-serif;margin-bottom:14px}
+.summary h3{font-family:Archivo,sans-serif;margin-bottom:14px}
 .sum-row{display:flex;justify-content:space-between;gap:14px;padding:7px 0;color:var(--muted);font-size:.94rem}
-.sum-row b{color:#fff;font-family:"JetBrains Mono",monospace}
+.sum-row b{color:#fff;font-family:"IBM Plex Mono",monospace}
 .sum-row.disc b{color:var(--lime)}
 .sum-total{border-top:1px dashed var(--line2);margin-top:10px;padding-top:14px;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.sum-total b{font-family:"JetBrains Mono",monospace;font-size:1.65rem;color:var(--cyan)}
+.sum-total b{font-family:"IBM Plex Mono",monospace;font-size:1.65rem;color:var(--cyan)}
 .promo-row{display:flex;gap:9px;margin:14px 0 8px}
 .promo-row input{flex:1;text-transform:uppercase;min-width:0}
 .promo-row button{background:rgba(0,229,255,.14);border:1px solid var(--cyan);color:#fff;font-weight:800;border-radius:12px;padding:0 18px;min-height:48px}
 .promo-hints{display:flex;flex-wrap:wrap;gap:7px}
-.promo-hints button{background:none;border:1px dashed var(--line2);color:var(--muted);border-radius:999px;padding:7px 12px;font-size:.78rem;font-weight:700;min-height:36px;font-family:"JetBrains Mono",monospace}
+.promo-hints button{background:none;border:1px dashed var(--line2);color:var(--muted);border-radius:999px;padding:7px 12px;font-size:.78rem;font-weight:700;min-height:36px;font-family:"IBM Plex Mono",monospace}
 .promo-msg{font-size:.85rem;margin-top:8px;min-height:1.2em}
 .upi-note{background:rgba(255,200,87,.07);border:1px solid rgba(255,200,87,.4);border-radius:12px;padding:12px 14px;font-size:.86rem;color:#ffe2a8;margin:14px 0}
 .rev-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
@@ -217,7 +240,7 @@ select:focus,input:focus{outline:2px solid var(--cyan);outline-offset:1px}
 .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media(max-width:820px){.visit-grid{grid-template-columns:1fr}}
 .visit-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:22px}
-.visit-card h3{font-family:Orbitron,sans-serif;margin-bottom:12px}
+.visit-card h3{font-family:Archivo,sans-serif;margin-bottom:12px}
 .hours{display:grid;gap:6px;color:var(--muted);font-size:.93rem}
 .hours div{display:flex;justify-content:space-between;gap:14px}
 .hours .today{color:#fff;font-weight:800}
@@ -230,7 +253,7 @@ footer.site button{background:none;border:none;color:var(--faint);font-weight:70
 .stickybar{position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(7,7,22,.95);backdrop-filter:blur(14px);border-top:1px solid var(--line2);padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 .stickybar .inner{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:12px}
 .sticky-total small{display:block;color:var(--muted);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase}
-.sticky-total b{font-family:"JetBrains Mono",monospace;font-size:1.22rem;color:var(--cyan)}
+.sticky-total b{font-family:"IBM Plex Mono",monospace;font-size:1.22rem;color:var(--cyan)}
 .sticky-total span{color:var(--muted);font-size:.8rem}
 .stickybar .btn{padding:12px 18px;min-height:48px}
 .stickybar .spacer{flex:1}
@@ -240,7 +263,7 @@ footer.site button{background:none;border:none;color:var(--faint);font-weight:70
 @media(min-width:700px){.overlay{place-items:center;padding:20px}}
 .sheet{background:linear-gradient(170deg,#15153c,#0b0b24);border:1px solid var(--line2);border-radius:22px 22px 0 0;width:100%;max-width:640px;max-height:92dvh;overflow:auto;padding:26px 24px calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 @media(min-width:700px){.sheet{border-radius:22px}}
-.sheet h2{font-family:Orbitron,sans-serif;font-size:1.28rem;margin-bottom:6px;padding-right:44px}
+.sheet h2{font-family:Archivo,sans-serif;font-size:1.28rem;margin-bottom:6px;padding-right:44px}
 .sheet .sub{color:var(--muted);font-size:.92rem;margin-bottom:18px}
 .close-x{float:right;width:42px;height:42px;border-radius:12px;background:#0a0a24;border:1px solid var(--line2);font-size:1.1rem;font-weight:800}
 .profile-rows{display:grid;gap:12px}
@@ -250,17 +273,167 @@ footer.site button{background:none;border:none;color:var(--faint);font-weight:70
 .toast{position:fixed;left:50%;bottom:110px;transform:translate(-50%,16px);background:#10102e;border:1px solid var(--cyan);color:#fff;font-weight:700;border-radius:13px;padding:13px 20px;z-index:120;opacity:0;pointer-events:none;transition:.25s;box-shadow:0 16px 40px rgba(0,0,0,.6);max-width:92vw;text-align:center}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 .owner-tools{display:grid;gap:20px}
-.owner-tools h4{font-family:Orbitron,sans-serif;font-size:.92rem;margin-bottom:9px;color:var(--cyan)}
+.owner-tools h4{font-family:Archivo,sans-serif;font-size:.92rem;margin-bottom:9px;color:var(--cyan)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+
+<style id="premium">
+/* Graphite showroom: silver glass, lime signal, red dot. No purple. */
+:root{--bg:#090a0b;--panel:#111315;--panel2:#17191c;--ink:#f4f4ef;--muted:#a9aba6;--faint:#74776f;
+--cyan:#cdea45;--violet:#d8d8d0;--pink:#ff3b30;--lime:#cdea45;--amber:#ffb224;
+--line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.18);
+--grad:linear-gradient(180deg,#ffffff,#cfcfc6);--r:20px}
+body::before{background:radial-gradient(720px 430px at 88% -6%,rgba(205,234,69,.10),transparent 60%),radial-gradient(640px 420px at -12% 24%,rgba(255,255,255,.06),transparent 60%),linear-gradient(180deg,#0d0e0f,#090a0b 42%,#0b0c0d)}
+body::after{background-image:radial-gradient(rgba(255,255,255,.13) 1px,transparent 1.4px);background-size:26px 26px;opacity:.35}
+h1,h2,.tool h3,.summary h3,.visit-card h3,.sheet h2{letter-spacing:-.02em}
+.grad-text{background:none;color:var(--cyan);-webkit-text-fill-color:var(--cyan)}
+.offerbar{background:#101211;border-bottom:1px solid var(--line)}
+.offerbar b{color:var(--cyan)}
+.countdown span{background:rgba(255,255,255,.06);border-color:var(--line2);color:#fff}
+header{background:rgba(9,10,11,.82);border-bottom:1px solid var(--line)}
+.logo-mark{background:#f4f4ef;color:#090a0b;box-shadow:none;border-radius:11px;position:relative}
+.logo-mark::after{content:"";position:absolute;top:6px;right:6px;width:7px;height:7px;border-radius:50%;background:var(--pink)}
+.logo small{color:var(--muted)}
+.navlinks a:hover{background:rgba(255,255,255,.07)}
+.callbtn,.btn-grad,.addbtn{background:var(--grad);color:#0b0c0d;box-shadow:inset 0 1px 0 #fff,0 10px 26px rgba(0,0,0,.45)}
+.btn-wa{background:#1faa55;color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 10px 26px rgba(0,0,0,.4)}
+.btn-ghost{background:rgba(255,255,255,.05);border-color:var(--line2)}
+.eyebrow{background:rgba(255,255,255,.05);border-color:var(--line2);color:#e8e8e0}
+.eyebrow i{background:var(--lime);box-shadow:0 0 10px rgba(205,234,69,.8)}
+.stat,.filters,.tool,.acc,.rev,.visit-card,.faq details,.bill-item{background:linear-gradient(165deg,rgba(255,255,255,.065),rgba(255,255,255,.018) 55%);border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,255,255,.09)}
+.stat b{color:#fff}
+.owner{background:linear-gradient(120deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border-color:var(--line2)}
+.owner:hover{border-color:rgba(205,234,69,.55)}
+.avatar{background:#f4f4ef;color:#0b0c0d;box-shadow:none}
+.badge{color:#e8e8e0;background:rgba(255,255,255,.05)}
+.ring{border-color:rgba(255,255,255,.16)}
+.ring.r2{border-color:rgba(205,234,69,.18)}
+.bigphone{border-color:#33363a;box-shadow:0 34px 80px rgba(0,0,0,.75),inset 0 1px 0 rgba(255,255,255,.25)}
+.bigphone .screen{background:linear-gradient(168deg,#26292d,#101214 52%,#1c2410 130%)}
+.float-chip{background:rgba(18,20,22,.92);border-color:var(--line2);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 16px 36px rgba(0,0,0,.55)}
+.sec-tag{color:var(--faint)}
+.demo-note{color:var(--amber);border-color:rgba(255,178,36,.45);background:rgba(255,178,36,.06)}
+.searchrow input,select,input[type=text],input[type=tel],input[type=date]{background:#0c0d0e;border-color:var(--line2)}
+select:focus,input:focus{outline-color:var(--cyan)}
+/* sliding pill */
+.chips,.tenures,.slotchips{position:relative}
+.chip-glider{position:absolute;top:0;left:0;border-radius:999px;background:#f4f4ef;box-shadow:inset 0 1px 0 #fff,0 6px 18px rgba(0,0,0,.4);transition:transform .38s cubic-bezier(.32,.72,.24,1),width .38s cubic-bezier(.32,.72,.24,1),height .38s;pointer-events:none;z-index:0}
+.chip{position:relative;z-index:1;background:transparent;border-color:var(--line2);transition:color .25s,border-color .25s,transform .12s}
+.chip.on{background:transparent;color:#0b0c0d;border-color:transparent;box-shadow:none}
+.no-glider .chip.on{background:#f4f4ef}
+.card{background:linear-gradient(170deg,rgba(255,255,255,.07),rgba(255,255,255,.02) 55%);border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,255,255,.1);transition:border-color .25s,transform .25s,box-shadow .25s}
+.card::before{height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent)}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.09) 48%,transparent 62%);transform:translateX(-120%);transition:transform .7s ease;pointer-events:none}
+@media(hover:hover){.card:hover{border-color:rgba(255,255,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 20px 44px rgba(0,0,0,.55);transform:translateY(-3px)}.card:hover::after{transform:translateX(120%)}}
+.brandtag{color:var(--muted)}
+.offtag{background:rgba(205,234,69,.12);color:var(--lime);border-color:rgba(205,234,69,.4)}
+.mini-phone{background:radial-gradient(180px 110px at 50% 62%,rgba(255,255,255,.09),transparent 70%)}
+.mp{border-color:#3a3d41;box-shadow:0 16px 32px rgba(0,0,0,.65),inset 0 1px 0 rgba(255,255,255,.3)}
+.spec{color:#d9dbd2;background:rgba(255,255,255,.05)}
+.var{background:#0c0d0e;transition:all .18s}
+.var.on{background:rgba(205,234,69,.13);border-color:var(--lime);box-shadow:none;color:#fff}
+.price{color:#fff;font-variant-numeric:tabular-nums}
+.emi-line b{color:var(--lime);font-variant-numeric:tabular-nums}
+.orderbtn{background:rgba(31,170,85,.13);border-color:rgba(31,170,85,.55);color:#6fe39a}
+.soldout span{border-color:var(--pink);color:#ff7a72}
+.result-box{background:#0c0d0e;border-color:var(--line2);box-shadow:inset 0 1px 0 rgba(255,255,255,.07)}
+.result-box .big{color:#fff;font-variant-numeric:tabular-nums}
+.field label output{color:var(--lime)}
+input[type=range]{accent-color:var(--lime)}
+.partner{color:#e8e8e0;background:rgba(255,255,255,.04)}
+.acc .icon{background:rgba(255,255,255,.05);border-color:var(--line2)}
+.acc .icon svg{stroke:#f4f4ef}
+.grade{background:var(--amber)}
+.health i{background:var(--lime)}
+.issue{background:#0c0d0e;transition:all .18s}
+.issue.on{border-color:var(--lime);background:rgba(205,234,69,.1);box-shadow:none}
+.strip span{background:rgba(255,255,255,.04)}
+.strip span b{color:var(--lime)}
+.summary{background:linear-gradient(165deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border-color:var(--line2);box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+.sum-total b,.sticky-total b{color:#fff;font-variant-numeric:tabular-nums}
+.sum-row b{font-variant-numeric:tabular-nums}
+.promo-row button{background:rgba(205,234,69,.12);border-color:rgba(205,234,69,.6)}
+.stickybar{background:rgba(10,11,12,.88);border-top:1px solid var(--line2)}
+.sheet{background:linear-gradient(170deg,#1a1c1e,#101112);border-color:var(--line2);box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+.profile-rows div{background:rgba(255,255,255,.04)}
+.profile-rows b{color:var(--lime)}
+.toast{background:#17191b;border-color:rgba(205,234,69,.6)}
+.close-x,.qty button{background:#0c0d0e}
+.faq summary::after{color:var(--lime)}
+.open-pill.open{background:rgba(205,234,69,.1);color:var(--lime);border-color:rgba(205,234,69,.45)}
+.open-pill.closed{background:rgba(255,59,48,.1);color:#ff8a82;border-color:rgba(255,59,48,.45)}
+/* instant tap feedback + ripple + progress */
+button,a.btn,.orderbtn,.chip,.var,.issue{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button:active,.btn:active,.orderbtn:active,.chip:active,.var:active,.issue:active{transform:scale(.965)}
+.btn,.addbtn,.orderbtn{position:relative;overflow:hidden;transition:transform .12s}
+.ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.45);transform:scale(0);animation:rip .5s ease-out forwards;pointer-events:none}
+@keyframes rip{to{transform:scale(2.6);opacity:0}}
+.btn-progress{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--lime);transition:width .45s cubic-bezier(.3,.7,.3,1)}
+.is-working{pointer-events:none;opacity:.92}
+.is-working .btn-progress{width:100%}
+/* skeleton */
+.skel{pointer-events:none}
+.sk{border-radius:9px;background:linear-gradient(100deg,rgba(255,255,255,.05) 40%,rgba(255,255,255,.14) 50%,rgba(255,255,255,.05) 60%);background-size:220% 100%;animation:shimmer 1.15s linear infinite}
+@keyframes shimmer{from{background-position:180% 0}to{background-position:-40% 0}}
+.sk-tag{width:38%;height:14px}.sk-phone{height:150px;border-radius:16px}
+.sk-line{height:15px}.w70{width:70%}.w45{width:45%}.w55{width:55%}
+.sk-btn{height:46px;border-radius:11px;margin-top:auto}
+/* card entrance (transform/opacity only) */
+body.ready .card,body.ready .acc{animation:rise .45s cubic-bezier(.3,.7,.3,1) both}
+body.ready .grid>.card:nth-child(2),body.ready .acc-grid>.acc:nth-child(2){animation-delay:.04s}
+body.ready .grid>.card:nth-child(3),body.ready .acc-grid>.acc:nth-child(3){animation-delay:.08s}
+body.ready .grid>.card:nth-child(4),body.ready .acc-grid>.acc:nth-child(4){animation-delay:.12s}
+body.ready .grid>.card:nth-child(n+5),body.ready .acc-grid>.acc:nth-child(n+5){animation-delay:.16s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.callbtn{white-space:nowrap}
+.card-actions .addbtn,.card-actions .orderbtn{font-size:.86rem;line-height:1.3;padding:11px 4px;text-align:center}
+@media(max-width:560px){.logo b{font-size:.9rem}.callbtn{padding:10px 12px;font-size:.88rem}}
+@media(prefers-reduced-motion:reduce){.sk{animation:none}body.ready .card,body.ready .acc{animation:none}.chip-glider{transition:none}}
+</style>
+<style id="legal-seo">
+.demo-pill{display:inline-flex;align-items:center;border:1px dashed rgba(255,178,36,.55);color:var(--amber);background:rgba(255,178,36,.07);border-radius:999px;padding:2px 10px;font-size:.72rem;font-weight:800;letter-spacing:.04em;white-space:nowrap}
+.rev .demo-pill{margin-bottom:10px}
+.no-hidden{border:1px solid rgba(205,234,69,.35);background:rgba(205,234,69,.06);border-radius:12px;padding:11px 14px;font-size:.86rem;color:#e6efc8;margin:12px 0}
+.no-hidden b{color:var(--lime)}
+.consent{display:flex;gap:11px;align-items:flex-start;background:rgba(255,255,255,.04);border:1px solid var(--line2);border-radius:13px;padding:13px 15px;margin-top:14px;font-size:.87rem;color:var(--muted)}
+.consent input[type=checkbox]{width:22px;height:22px;flex:0 0 22px;margin-top:1px;accent-color:var(--lime);cursor:pointer}
+.consent label{cursor:pointer}
+.consent button{background:none;border:none;color:var(--lime);font-weight:800;text-decoration:underline;text-underline-offset:3px;padding:2px;min-height:32px}
+footer.site{padding:38px 0 18px}
+.legal-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:26px;align-items:start}
+@media(max-width:820px){.legal-grid{grid-template-columns:1fr}}
+.legal-grid h3{color:#fff;font-size:1rem;margin-bottom:9px;letter-spacing:.02em}
+.legal-grid p{margin-bottom:7px;line-height:1.65}
+.legal-grid .ph{color:var(--amber)}
+.legal-links{display:grid;justify-items:start;gap:2px}
+footer.site .legal-links button{color:#e8e8e0;font-size:.92rem;padding:8px 2px;text-align:left}
+footer.site .legal-links button:hover{color:var(--lime)}
+.legal-bottom{display:flex;flex-wrap:wrap;gap:6px 26px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin-top:26px;padding-top:16px;font-size:.82rem;color:var(--faint)}
+.legal-body{display:grid;gap:16px;color:#dfe0d8;font-size:.93rem;line-height:1.7}
+.legal-body h3{color:#fff;font-size:.98rem;margin-bottom:4px}
+.legal-body p,.legal-body li{color:var(--muted)}
+.legal-body ul{padding-left:20px;display:grid;gap:5px}
+.legal-body .ph{color:var(--amber)}
+.legal-body a{color:var(--lime);font-weight:700}
+.cookie-banner{position:fixed;left:14px;right:14px;bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:80;max-width:760px;margin:0 auto;background:rgba(18,20,22,.96);backdrop-filter:blur(14px);border:1px solid var(--line2);border-radius:18px;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 22px 50px rgba(0,0,0,.6);padding:16px 18px;display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;transform:translateY(14px);opacity:0;transition:transform .35s cubic-bezier(.3,.7,.3,1),opacity .35s}
+.cookie-banner.show{transform:none;opacity:1}
+.cookie-banner[hidden]{display:none}
+.cookie-banner p{flex:1;min-width:min(300px,100%);font-size:.88rem;color:var(--muted);line-height:1.6}
+.cookie-banner p b{color:#fff}
+.cookie-banner p button{background:none;border:none;color:var(--lime);font-weight:800;text-decoration:underline;text-underline-offset:3px;padding:2px;min-height:32px}
+.cookie-actions{display:flex;gap:9px;flex-wrap:wrap}
+.cookie-actions .btn{padding:11px 18px;min-height:46px}
+@media(prefers-reduced-motion:reduce){.cookie-banner{transition:none}}
 </style>
 </head>
 <body>
 <div class="offerbar"><div class="wrap">
-<span id="offerText">🎉 <b>New Year Sale</b> — Zero down payment EMI + up to ₹2,000 exchange bonus</span>
-<span class="countdown" aria-label="Sale countdown"><span id="cdD">00</span><small>days</small><span id="cdH">00</span><small>hrs</small><span id="cdM">00</span><small>min</small><span id="cdS">00</span><small>sec</small></span>
+<span id="offerText"><b>New Year Sale</b> — Zero down payment EMI + up to ₹2,000 exchange bonus</span>
+<span class="demo-pill">Demo offer &amp; countdown</span>
+<span class="countdown" aria-label="Demo sale countdown"><span id="cdD">00</span><small>days</small><span id="cdH">00</span><small>hrs</small><span id="cdM">00</span><small>min</small><span id="cdS">00</span><small>sec</small></span>
 </div></div>
 <header><div class="wrap nav">
-<a class="logo" href="#top"><span class="logo-mark">N</span><span><b>NOVAMOBILES</b><small>Gurdaspur</small></span></a>
+<a class="logo" href="#top" aria-label="NovaMobiles Gurdaspur — home"><span class="logo-mark" aria-hidden="true">N</span><span><b>NOVAMOBILES</b><small>Gurdaspur</small></span></a>
 <nav class="navlinks" aria-label="Sections"><a href="#phones">Phones</a><a href="#emi">EMI</a><a href="#exchange">Exchange</a><a href="#accessories">Accessories</a><a href="#repair">Repair</a><a href="#secondhand">Second-Hand</a><a href="#visit">Visit</a></nav>
 <a class="callbtn" href="tel:+919876625388">Call 98766 25388</a>
 </div></header>
@@ -279,7 +452,7 @@ footer.site button{background:none;border:none;color:var(--faint);font-weight:70
 <div class="stat"><b>20+</b><span>Phones in catalog</span></div>
 <div class="stat"><b>0%</b><span>Down payment*</span></div>
 <div class="stat"><b>45 min</b><span>Screen repair*</span></div>
-<div class="stat"><b>4.8★</b><span>Customer rating</span></div>
+<div class="stat"><b>4.8★</b><span>Customer rating (demo)</span></div>
 </div>
 <button class="owner" id="ownerCard" aria-haspopup="dialog">
 <span class="avatar" aria-hidden="true">RK</span>
@@ -325,7 +498,7 @@ footer.site button{background:none;border:none;color:var(--faint);font-weight:70
 </div>
 <div class="tool-grid">
 <div class="tool">
-<h3>💳 EMI Calculator</h3>
+<h3>EMI Calculator</h3>
 <p>Slide the price, choose down payment and tenure — monthly EMI updates live.</p>
 <div class="field"><label>Phone price <output id="emiPriceOut"></output></label><input type="range" id="emiPrice" min="8000" max="120000" step="500" value="24999" aria-label="Phone price"></div>
 <div class="field"><label>Down payment <output id="emiDownOut"></output></label><input type="range" id="emiDown" min="0" max="60000" step="500" value="0" aria-label="Down payment"></div>
@@ -339,10 +512,10 @@ footer.site button{background:none;border:none;color:var(--faint);font-weight:70
 <div><span>Interest (no-cost EMI*)</span><b>₹0</b></div>
 </div></div>
 <div class="partners"><span class="partner">Bajaj Finserv*</span><span class="partner">TVS Credit*</span><span class="partner">HDFC Bank*</span><span class="partner">Home Credit*</span></div>
-<p class="fine">*Demo finance partners. EMI approval depends on the finance company's eligibility check — Aadhaar, PAN and bank details usually required. No-cost EMI on select models/tenures.</p>
+<p class="fine">*Demo finance partners. EMI approval depends on the finance company's eligibility check — Aadhaar, PAN and bank details usually required. No-cost EMI on select models/tenures. Any processing fee, interest or charge by the finance company is disclosed to you before you sign — nothing is added without telling you first.</p>
 </div>
 <div class="tool" id="exchange">
-<h3>♻️ Exchange Estimator</h3>
+<h3>Exchange Estimator</h3>
 <p>Tell us about your old phone — get an estimated value range plus sale bonus.</p>
 <div class="form2">
 <div class="field"><label for="exBrand">Old phone brand</label><select id="exBrand"><option>Samsung</option><option>Apple iPhone</option><option>Vivo</option><option>Oppo</option><option>Realme</option><option>Redmi / Xiaomi</option><option>OnePlus</option><option>Other</option></select></div>
@@ -379,7 +552,7 @@ footer.site button{background:none;border:none;color:var(--faint);font-weight:70
 </div>
 <div class="repair-grid">
 <div class="tool">
-<h3>🔧 What's wrong with your phone?</h3>
+<h3>What's wrong with your phone?</h3>
 <p>Tap an issue — estimate updates instantly.</p>
 <div class="issue-grid" id="issueGrid"></div>
 <div class="form2">
@@ -393,7 +566,7 @@ footer.site button{background:none;border:none;color:var(--faint);font-weight:70
 </div>
 </div>
 <div class="tool">
-<h3>📅 Pick your slot</h3>
+<h3>Pick your slot</h3>
 <p>We confirm availability on WhatsApp before you come.</p>
 <div class="field"><label for="repDate">Date</label><input type="date" id="repDate"></div>
 <div class="field"><label>Time slot</label><div class="slotchips" id="slotChips"></div></div>
@@ -406,8 +579,13 @@ footer.site button{background:none;border:none;color:var(--faint);font-weight:70
 <div class="big" id="repEstimate">—</div>
 <div class="rows"><div><span>Issue</span><b id="repIssueName">—</b></div><div><span>Typical time</span><b id="repTime">—</b></div></div>
 </div>
+<div class="consent">
+<input type="checkbox" id="repConsent">
+<span><label for="repConsent">I agree that NovaMobiles may contact me on call/WhatsApp about this repair booking and use the details I entered only for this request.</label>
+<button type="button" data-legal="privacy">Read Privacy Policy</button></span>
+</div>
 <button class="btn btn-wa" id="repWhats" style="width:100%;margin-top:14px">Book Repair on WhatsApp</button>
-<p class="fine">Estimate only — exact quote after diagnosis at the shop. *Software/data services subject to ownership verification. Parts quality &amp; repair warranty confirmed by owner at booking.</p>
+<p class="fine">Estimate only — exact quote after diagnosis at the shop. *Software/data services subject to ownership verification. Parts quality &amp; repair warranty confirmed by owner at booking. No repair work beyond the approved estimate is done without your confirmation — no hidden charges.</p>
 </div>
 </div>
 </div></section>
@@ -429,11 +607,12 @@ footer.site button{background:none;border:none;color:var(--faint);font-weight:70
 <div class="bill-grid">
 <div class="bill-items" id="billItems"></div>
 <div class="summary">
-<h3>🧾 Bill Summary</h3>
+<h3>Bill Summary</h3>
 <div class="sum-row"><span>Subtotal</span><b id="sumSub">₹0</b></div>
 <div class="sum-row disc" id="sumDiscRow" style="display:none"><span id="sumDiscLabel">Promo discount</span><b id="sumDisc">−₹0</b></div>
 <div class="sum-row"><span>EMI (12 months, no-cost*)</span><b id="sumEmi">₹0/mo</b></div>
 <div class="sum-total"><span>Total to pay</span><b id="sumTotal">₹0</b></div>
+<p class="no-hidden"><b>No hidden charges on this website.</b> The total above is all you are asked to pay here. If GST, an EMI processing fee or any other charge applies, the shop confirms it on WhatsApp before you pay — never after.</p>
 <div class="promo-row"><input type="text" id="promoInput" placeholder="Promo code" aria-label="Promo code"><button id="promoApply">Apply</button></div>
 <div class="promo-hints">
 <button data-promo="NEWYEAR5">NEWYEAR5 · 5% off*</button>
@@ -441,7 +620,7 @@ footer.site button{background:none;border:none;color:var(--faint);font-weight:70
 <button data-promo="FREEBUDS">FREEBUDS · ₹1,299 off*</button>
 </div>
 <p class="promo-msg" id="promoMsg" role="status"></p>
-<div class="upi-note">💡 <b>UPI advance:</b> Pay a small token advance by UPI to block your phone — the shop confirms your order on WhatsApp first. Nothing is auto-confirmed online.</div>
+<div class="upi-note"><b>UPI advance:</b> Pay a small token advance by UPI to block your phone — the shop confirms your order on WhatsApp first. Nothing is auto-confirmed online.</div>
 <button class="btn btn-wa" id="billWhats" style="width:100%">Send Bill &amp; Order on WhatsApp</button>
 <p class="fine">*Promo terms: NEWYEAR5 = 5% off up to ₹2,000. STUDENT1000 = ₹1,000 off on orders above ₹15,000 with student ID. FREEBUDS = ₹1,299 off on orders above ₹24,999. One promo per bill. Demo offers.</p>
 </div>
@@ -452,12 +631,13 @@ footer.site button{background:none;border:none;color:var(--faint);font-weight:70
 <div class="sec-head">
 <div><span class="sec-tag">// 07 · Reviews</span><h2>Gurdaspur <span class="grad-text">Trusts Us</span></h2></div>
 <p>Demo reviews shown for layout — real Google reviews will appear here on the live site.</p>
+<span class="demo-note">All reviews below are demo samples, not real customer reviews</span>
 </div>
 <div class="rev-grid">
-<article class="rev"><div class="stars">★★★★★</div><p>"Bought my Vivo on zero down payment EMI. Everything — price, EMI, exchange of my old phone — was clear before I visited. Billing took 15 minutes."</p><footer><b>Harpreet Singh</b>Batala Road, Gurdaspur</footer></article>
-<article class="rev"><div class="stars">★★★★★</div><p>"iPhone screen replaced the same evening. They showed the estimate on WhatsApp first and the final bill matched it. Very professional."</p><footer><b>Simran Kaur</b>Civil Lines, Gurdaspur</footer></article>
-<article class="rev"><div class="stars">★★★★★</div><p>"Got ₹7,500 for my 2-year-old Realme plus exchange bonus on a new Samsung. Best rate I checked in three shops."</p><footer><b>Rohit Sharma</b>Dhariwal</footer></article>
-<article class="rev"><div class="stars">★★★★☆</div><p>"Second-hand OnePlus with 91% battery health, exactly as listed. One month shop warranty gave full confidence."</p><footer><b>Amanpreet Gill</b>Qadian</footer></article>
+<article class="rev"><span class="demo-pill">Demo review</span><div class="stars" role="img" aria-label="Rated 5 out of 5 stars (demo)">★★★★★</div><p>"Bought my Vivo on zero down payment EMI. Everything — price, EMI, exchange of my old phone — was clear before I visited. Billing took 15 minutes."</p><footer><b>Harpreet Singh</b>Batala Road, Gurdaspur</footer></article>
+<article class="rev"><span class="demo-pill">Demo review</span><div class="stars" role="img" aria-label="Rated 5 out of 5 stars (demo)">★★★★★</div><p>"iPhone screen replaced the same evening. They showed the estimate on WhatsApp first and the final bill matched it. Very professional."</p><footer><b>Simran Kaur</b>Civil Lines, Gurdaspur</footer></article>
+<article class="rev"><span class="demo-pill">Demo review</span><div class="stars" role="img" aria-label="Rated 5 out of 5 stars (demo)">★★★★★</div><p>"Got ₹7,500 for my 2-year-old Realme plus exchange bonus on a new Samsung. Best rate I checked in three shops."</p><footer><b>Rohit Sharma</b>Dhariwal</footer></article>
+<article class="rev"><span class="demo-pill">Demo review</span><div class="stars" role="img" aria-label="Rated 4 out of 5 stars (demo)">★★★★☆</div><p>"Second-hand OnePlus with 91% battery health, exactly as listed. One month shop warranty gave full confidence."</p><footer><b>Amanpreet Gill</b>Qadian</footer></article>
 </div>
 </div></section>
 
@@ -481,7 +661,7 @@ footer.site button{background:none;border:none;color:var(--faint);font-weight:70
 </div>
 <div class="visit-grid">
 <div class="visit-card">
-<h3>📍 NovaMobiles, Gurdaspur</h3>
+<h3>NovaMobiles, Gurdaspur</h3>
 <span class="open-pill open" id="openPill">● Checking hours…</span>
 <p style="color:var(--muted);margin-bottom:16px">Main Market Road, Near Bus Stand,<br>Gurdaspur, Punjab 143521 <span style="color:var(--amber)">(demo address)</span></p>
 <div style="display:flex;flex-wrap:wrap;gap:10px">
@@ -492,7 +672,7 @@ footer.site button{background:none;border:none;color:var(--faint);font-weight:70
 <p class="fine">Brand names are shown only to identify catalog models. Authorised-dealer status is confirmed by the shop owner.</p>
 </div>
 <div class="visit-card">
-<h3>🕙 Shop Hours</h3>
+<h3>Shop Hours</h3>
 <div class="hours" id="hoursList"></div>
 </div>
 </div>
@@ -500,10 +680,53 @@ footer.site button{background:none;border:none;color:var(--faint);font-weight:70
 </main>
 
 <footer class="site"><div class="wrap">
-<span><b style="color:#fff;font-family:Orbitron,sans-serif">NOVAMOBILES</b> · Gurdaspur · Demo website — prices, stock &amp; offers are sample data.</span>
-<span>Call / WhatsApp: <a href="tel:+919876625388" style="color:var(--cyan);font-weight:800">98766 25388</a></span>
+<div class="legal-grid">
+<div>
+<h3>NOVAMOBILES · Gurdaspur</h3>
+<p><span class="ph">[Registered business name — to be replaced]</span><br>
+<span class="ph">[Shop No., Main Market Road, Near Bus Stand]</span>,<br>Gurdaspur, Punjab 143521 <span class="ph">(demo address)</span></p>
+<p>Call / WhatsApp: <a href="tel:+919876625388" style="color:var(--lime);font-weight:800">98766 25388</a><br>
+Email: <span class="ph">[business email — to be replaced]</span><br>
+GSTIN: <span class="ph">[to be added if registered]</span></p>
+</div>
+<div>
+<h3>Grievance Officer</h3>
+<p><span class="ph">[Name — to be replaced]</span><br>
+Phone / WhatsApp: <a href="tel:+919876625388" style="color:var(--lime);font-weight:800">98766 25388</a><br>
+Email: <span class="ph">[grievance email — to be replaced]</span></p>
+<p>Complaints are acknowledged within 48 hours and resolved within 30 days of receipt.</p>
+</div>
+<div>
+<h3>Legal</h3>
+<div class="legal-links">
+<button type="button" data-legal="privacy">Privacy Policy</button>
+<button type="button" data-legal="terms">Terms &amp; Conditions</button>
+<button type="button" data-legal="refund">Refund &amp; Cancellation</button>
 <button id="ownerPanelBtn">Owner Panel</button>
+</div>
+</div>
+</div>
+<div class="legal-bottom">
+<span>© <span id="yearNow">2026</span> NovaMobiles, Gurdaspur. Demo website — prices, stock, reviews &amp; offers are sample data; final price and stock are confirmed by the shop.</span>
+<span>No hidden charges — every charge is confirmed before payment.</span>
+</div>
 </div></footer>
+
+<div class="overlay" id="legalOverlay" role="dialog" aria-modal="true" aria-labelledby="legalTitle">
+<div class="sheet">
+<button class="close-x" data-close aria-label="Close">✕</button>
+<h2 id="legalTitle">Privacy Policy</h2>
+<p class="sub">NovaMobiles, Gurdaspur · <span style="color:var(--amber)">Demo text — business details in [brackets] to be replaced before go-live.</span></p>
+<div class="legal-body" id="legalBody"></div>
+</div></div>
+
+<div class="cookie-banner" id="cookieBanner" role="region" aria-label="Cookie consent" hidden>
+<p><b>We value your privacy.</b> This demo website sets no tracking cookies. If analytics or marketing cookies are added on the live site, they will run only with your consent. <button type="button" data-legal="privacy">Privacy Policy</button></p>
+<div class="cookie-actions">
+<button class="btn btn-ghost" id="cookieDecline" type="button">Decline</button>
+<button class="btn btn-grad" id="cookieAccept" type="button">Accept</button>
+</div>
+</div>
 
 <div class="stickybar"><div class="inner">
 <div class="sticky-total"><small>Your bill</small><b id="stickyTotal">₹0</b> <span id="stickyCount">· 0 items</span></div>
@@ -563,6 +786,39 @@ function waLink(msg){return "https://wa.me/"+WA+"?text="+encodeURIComponent(msg)
 var toastTimer;
 function toast(msg){var t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.classList.remove("show");},2600);}
 
+
+var REDUCED=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function countUp(el,from,to,fmt){
+  if(!el)return;
+  var start=(from===null||from===undefined)?(parseFloat(el.dataset.v)||0):from;
+  el.dataset.v=to;
+  if(REDUCED||start===to){el.textContent=fmt(to);return;}
+  if(el._raf)cancelAnimationFrame(el._raf);
+  var t0=null,dur=520;
+  function step(ts){
+    if(!t0)t0=ts;
+    var k=Math.min((ts-t0)/dur,1),e=1-Math.pow(1-k,3);
+    el.textContent=fmt(start+(to-start)*e);
+    if(k<1)el._raf=requestAnimationFrame(step);
+  }
+  el._raf=requestAnimationFrame(step);
+}
+function countRange(el,lo,hi){
+  if(!el)return;
+  var plo=parseFloat(el.dataset.lo)||0,phi=parseFloat(el.dataset.hi)||0;
+  el.dataset.lo=lo;el.dataset.hi=hi;
+  if(REDUCED||(plo===lo&&phi===hi)){el.textContent=inr(lo)+" – "+inr(hi);return;}
+  if(el._raf)cancelAnimationFrame(el._raf);
+  var t0=null,dur=520;
+  function step(ts){
+    if(!t0)t0=ts;
+    var k=Math.min((ts-t0)/dur,1),e=1-Math.pow(1-k,3);
+    el.textContent=inr(plo+(lo-plo)*e)+" – "+inr(phi+(hi-phi)*e);
+    if(k<1)el._raf=requestAnimationFrame(step);
+  }
+  el._raf=requestAnimationFrame(step);
+}
+
 /* ---------- catalog data (demo prices) ---------- */
 var PHONES=[
 {name:"Redmi 14C 5G",brand:"Redmi",specs:["6.88\" 120Hz","50MP","5160mAh"],c:["#00c6ff","#0072ff"],v:[["4GB + 64GB",9999,13999],["6GB + 128GB",11999,15999]]},
@@ -579,12 +835,12 @@ var PHONES=[
 {name:"OnePlus Nord 4 5G",brand:"OnePlus",specs:["6.74\" AMOLED","50MP OIS","5500mAh"],c:["#cb2d3e","#ef473a"],v:[["8GB + 128GB",26999,32999],["12GB + 256GB",30999,37999]]},
 {name:"iQOO Neo 10 5G",brand:"iQOO",specs:["6.78\" AMOLED","50MP OIS","7000mAh"],c:["#141e30","#f5af19"],v:[["8GB + 256GB",31999,38999],["16GB + 512GB",39999,46999]]},
 {name:"Vivo V50 5G",brand:"Vivo",specs:["6.77\" AMOLED","50MP ZEISS","6000mAh"],c:["#41295a","#2f0743"],v:[["8GB + 128GB",31999,39999],["12GB + 512GB",39999,47999]]},
-{name:"Samsung Galaxy S24 FE",brand:"Samsung",specs:["6.7\" AMOLED","50MP OIS","4700mAh"],c:["#3557ff","#8b5cf6"],v:[["8GB + 128GB",37999,59999],["8GB + 256GB",41999,64999]]},
+{name:"Samsung Galaxy S24 FE",brand:"Samsung",specs:["6.7\" AMOLED","50MP OIS","4700mAh"],c:["#3a3f45","#cdea45"],v:[["8GB + 128GB",37999,59999],["8GB + 256GB",41999,64999]]},
 {name:"OnePlus 13R 5G",brand:"OnePlus",specs:["6.78\" AMOLED","50MP OIS","6000mAh"],c:["#232526","#cb2d3e"],v:[["12GB + 256GB",39999,46999],["16GB + 512GB",44999,51999]]},
 {name:"iPhone 15",brand:"iPhone",specs:["6.1\" Super Retina","48MP","Dynamic Island"],c:["#3a3a3c","#8e8e93"],v:[["128GB",59900,69900],["256GB",69900,79900]]},
 {name:"iPhone 16",brand:"iPhone",specs:["6.1\" Super Retina","48MP Fusion","A18 chip"],c:["#0a84ff","#5e5ce6"],v:[["128GB",69900,79900],["256GB",79900,89900]]},
 {name:"Samsung Galaxy S25",brand:"Samsung",specs:["6.2\" AMOLED 120Hz","50MP","Galaxy AI"],c:["#00e5ff","#3557ff"],v:[["12GB + 128GB",64999,80999],["12GB + 256GB",68999,84999]]},
-{name:"Samsung Galaxy S25 Ultra",brand:"Samsung",specs:["6.9\" AMOLED","200MP","S Pen"],c:["#8b5cf6","#ff4ecd"],v:[["12GB + 256GB",79999,129999],["12GB + 512GB",91999,141999]]}
+{name:"Samsung Galaxy S25 Ultra",brand:"Samsung",specs:["6.9\" AMOLED","200MP","S Pen"],c:["#23262a","#8f948c"],v:[["12GB + 256GB",79999,129999],["12GB + 512GB",91999,141999]]}
 ];
 var ACCESSORIES=[
 {name:"Premium Back Cover",desc:"Shockproof, model-fit",price:399,mrp:799,icon:'<rect x="7" y="3" width="10" height="18" rx="2.5"/><circle cx="12" cy="7" r="1.6"/>'},
@@ -653,19 +909,27 @@ function renderPhones(){
     return '<article class="card">'
       +(soldOut[p.name]?'<div class="soldout"><span>SOLD OUT</span></div>':"")
       +'<div class="tagrow"><span class="brandtag">'+esc(p.brand)+'</span><span class="offtag">'+off+'% OFF</span></div>'
-      +'<div class="mini-phone"><div class="mp" data-init="'+init+'" style="background:linear-gradient(165deg,'+p.c[0]+','+p.c[1]+')"></div></div>'
+      +'<div class="mini-phone"><div class="mp" role="img" aria-label="'+esc(p.name)+' phone illustration" data-init="'+init+'" style="background:linear-gradient(165deg,'+p.c[0]+','+p.c[1]+')"></div></div>'
       +'<h3>'+esc(p.name)+'</h3>'
       +'<div class="specs">'+p.specs.map(function(s){return '<span class="spec">'+esc(s)+'</span>';}).join("")+'</div>'
       +'<div class="variants">'+p.v.map(function(vv,j){
           return '<button class="var'+(j===vi?" on":"")+'" data-var="'+i+':'+j+'">'+esc(vv[0])+'</button>';}).join("")+'</div>'
-      +'<div class="price-row"><span class="price">'+inr(v[1])+'</span><span class="mrp">'+inr(v[2])+'</span></div>'
-      +'<p class="emi-line">EMI <b>'+inr(Math.ceil(v[1]/12))+'/mo</b> × 12 · zero down payment*</p>'
+      +'<div class="price-row"><span class="price" data-price="'+v[1]+'">'+inr(v[1])+'</span><span class="mrp">'+inr(v[2])+'</span></div>'
+      +'<p class="emi-line">EMI <b data-emi="'+Math.ceil(v[1]/12)+'">'+inr(Math.ceil(v[1]/12))+'/mo</b> × 12 · zero down payment*</p>'
       +'<div class="card-actions"><button class="addbtn" data-add-phone="'+i+'">Add to Bill</button>'
       +'<a class="orderbtn" target="_blank" rel="noopener" href="'+waLink(orderMsg)+'">WhatsApp Order</a></div>'
       +'</article>';
   }).join("");
   grid.querySelectorAll("[data-var]").forEach(function(el){el.onclick=function(){
-    var parts=el.dataset.var.split(":");selVariant[parts[0]]=+parts[1];renderPhones();};});
+    var parts=el.dataset.var.split(":"),idx=+parts[0];
+    var oldV=PHONES[idx].v[selVariant[idx]||0][1];
+    selVariant[idx]=+parts[1];renderPhones();
+    var card=grid.querySelector('[data-add-phone="'+idx+'"]');
+    if(card){card=card.closest(".card");
+      var pe=card.querySelector("[data-price]"),ee=card.querySelector("[data-emi]");
+      if(pe)countUp(pe,oldV,+pe.dataset.price,function(n){return inr(n);});
+      if(ee)countUp(ee,Math.ceil(oldV/12),+ee.dataset.emi,function(n){return inr(n)+"/mo";});
+    }};});
   grid.querySelectorAll("[data-add-phone]").forEach(function(el){el.onclick=function(){
     var i=+el.dataset.addPhone,p=PHONES[i],v=p.v[selVariant[i]||0];
     addToCart(p.name,v[0],v[1]);};});
@@ -675,7 +939,7 @@ document.getElementById("search").addEventListener("input",function(e){fSearch=e
 /* ---------- accessories + second hand ---------- */
 function renderAccessories(){
   document.getElementById("accGrid").innerHTML=ACCESSORIES.map(function(a,i){
-    return '<article class="acc"><div class="icon"><svg viewBox="0 0 24 24">'+a.icon+'</svg></div>'
+    return '<article class="acc"><div class="icon" role="img" aria-label="'+esc(a.name)+' icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'+a.icon+'</svg></div>'
       +'<h3>'+esc(a.name)+'</h3><p>'+esc(a.desc)+'</p>'
       +'<div class="price-row"><span class="price">'+inr(a.price)+'</span><span class="mrp">'+inr(a.mrp)+'</span></div>'
       +'<button class="addbtn" data-add-acc="'+i+'">Add to Bill</button></article>';
@@ -688,10 +952,10 @@ function renderSecondHand(){
     var msg="Hi NovaMobiles, I am interested in the second-hand "+s.name+" ("+s.grade+", battery "+s.health+"%) at "+inr(s.price)+" (demo). Is it available?";
     return '<article class="card sh-card"><span class="grade">'+s.grade+'</span>'
       +'<div class="tagrow"><span class="brandtag">Pre-owned</span></div>'
-      +'<div class="mini-phone"><div class="mp" data-init="" style="background:linear-gradient(165deg,'+s.c[0]+','+s.c[1]+')"></div></div>'
+      +'<div class="mini-phone"><div class="mp" role="img" aria-label="Second-hand '+esc(s.name)+' phone illustration" data-init="" style="background:linear-gradient(165deg,'+s.c[0]+','+s.c[1]+')"></div></div>'
       +'<h3>'+esc(s.name)+'</h3>'
       +'<p class="emi-line">Battery health <b>'+s.health+'%</b></p>'
-      +'<div class="health"><i style="width:'+s.health+'%"></i></div>'
+      +'<div class="health" role="img" aria-label="Battery health '+s.health+' percent"><i style="width:'+s.health+'%"></i></div>'
       +'<p class="emi-line">'+esc(s.note)+'</p>'
       +'<div class="price-row"><span class="price">'+inr(s.price)+'</span><span class="mrp">'+inr(s.mrp)+'</span></div>'
       +'<div class="card-actions"><button class="addbtn" data-add-sh="'+i+'">Add to Bill</button>'
@@ -733,13 +997,13 @@ function renderBill(){
       var k=el.dataset.dec;cart[k].qty--;if(cart[k].qty<1)delete cart[k];renderBill();};});
   }
   var t=cartTotals();
-  document.getElementById("sumSub").textContent=inr(t.sub);
+  countUp(document.getElementById("sumSub"),null,t.sub,function(n){return inr(n);});
   document.getElementById("sumDiscRow").style.display=t.disc?"flex":"none";
   document.getElementById("sumDiscLabel").textContent="Promo "+(promo||"")+" discount";
   document.getElementById("sumDisc").textContent="−"+inr(t.disc);
-  document.getElementById("sumEmi").textContent=inr(Math.ceil(t.total/12))+"/mo";
-  document.getElementById("sumTotal").textContent=inr(t.total);
-  document.getElementById("stickyTotal").textContent=inr(t.total);
+  countUp(document.getElementById("sumEmi"),null,Math.ceil(t.total/12),function(n){return inr(n)+"/mo";});
+  countUp(document.getElementById("sumTotal"),null,t.total,function(n){return inr(n);});
+  countUp(document.getElementById("stickyTotal"),null,t.total,function(n){return inr(n);});
   document.getElementById("stickyCount").textContent="· "+t.count+(t.count===1?" item":" items");
 }
 function applyPromo(code){
@@ -792,9 +1056,9 @@ function calcEmi(){
   var down=+downEl.value,loan=Math.max(price-down,0),monthly=Math.ceil(loan/tenure);
   document.getElementById("emiPriceOut").textContent=inr(price);
   document.getElementById("emiDownOut").textContent=down===0?"₹0 (zero down*)":inr(down);
-  document.getElementById("emiMonthly").textContent=inr(monthly)+"/mo";
-  document.getElementById("emiLoan").textContent=inr(loan);
-  document.getElementById("emiTotal").textContent=inr(price)+" (last EMI adjusted)";
+  countUp(document.getElementById("emiMonthly"),null,monthly,function(n){return inr(n)+"/mo";});
+  countUp(document.getElementById("emiLoan"),null,loan,function(n){return inr(n);});
+  countUp(document.getElementById("emiTotal"),null,price,function(n){return inr(n)+" (last EMI adjusted)";});
 }
 document.getElementById("emiPrice").addEventListener("input",calcEmi);
 document.getElementById("emiDown").addEventListener("input",calcEmi);
@@ -809,9 +1073,9 @@ function calcExchange(){
   var mid=base*ageFactor*cond;
   var lo=Math.max(Math.round(mid*0.85/100)*100,500),hi=Math.round(mid*1.15/100)*100;
   var bonus=seg==="flagship"||seg==="premium"?2000:1000;
-  document.getElementById("exValue").textContent=inr(lo)+" – "+inr(hi);
+  countRange(document.getElementById("exValue"),lo,hi);
   document.getElementById("exBonus").textContent="+"+inr(bonus);
-  document.getElementById("exTotal").textContent=inr(lo+bonus)+" – "+inr(hi+bonus);
+  countRange(document.getElementById("exTotal"),lo+bonus,hi+bonus);
   return {lo:lo,hi:hi,bonus:bonus};
 }
 ["exBrand","exSegment","exAge","exCond"].forEach(function(id){
@@ -832,7 +1096,7 @@ function renderIssues(){
     return '<button class="issue'+(selIssue===i?" on":"")+'" data-issue="'+i+'"><b>'+esc(s.name)+'</b><span>'+inr(s.lo)+" – "+inr(s.hi)+'</span></button>';}).join("");
   document.querySelectorAll("[data-issue]").forEach(function(el){el.onclick=function(){selIssue=+el.dataset.issue;renderIssues();};});
   var s=ISSUES[selIssue];
-  document.getElementById("repEstimate").textContent=inr(s.lo)+" – "+inr(s.hi);
+  countRange(document.getElementById("repEstimate"),s.lo,s.hi);
   document.getElementById("repIssueName").textContent=s.name;
   document.getElementById("repTime").textContent=s.time;
 }
@@ -857,6 +1121,7 @@ document.getElementById("repWhats").onclick=function(){
   var phone=document.getElementById("repPhone").value.trim();
   if(!model){toast("Please enter your phone model for repair.");document.getElementById("repModel").focus();return;}
   if(phone&&phone.replace(/\D/g,"").length<10){toast("Please enter a valid 10-digit mobile number.");document.getElementById("repPhone").focus();return;}
+  if(!document.getElementById("repConsent").checked){toast("Please tick the consent box so we can contact you about this repair.");document.getElementById("repConsent").focus();return;}
   var dateTxt=date?new Date(date+"T00:00:00").toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short",year:"numeric"}):"Not selected";
   var lines=["Hi NovaMobiles, I want to book a repair:","",
     "Phone: "+brand+" "+model,
@@ -918,7 +1183,7 @@ function refreshPanelSold(){
 document.getElementById("panelOfferBtn").onclick=function(){
   var v=document.getElementById("panelOffer").value.trim();
   if(!v){toast("Type the new offer text first.");return;}
-  document.getElementById("offerText").innerHTML="🎉 <b>"+esc(v)+"</b>";
+  document.getElementById("offerText").innerHTML="<b>"+esc(v)+"</b>";
   toast("Offer banner updated for this session.");
 };
 document.getElementById("panelSoldBtn").onclick=function(){
@@ -933,7 +1198,7 @@ document.getElementById("panelAddBtn").onclick=function(){
   var price=parseInt(document.getElementById("panelPrice").value.replace(/\D/g,""),10);
   var variant=document.getElementById("panelVariant").value.trim()||"Standard";
   if(!name||!price){toast("Enter phone name and price to add it.");return;}
-  PHONES.unshift({name:name,brand:brand,specs:["New arrival","Shop stock"],c:["#00e5ff","#8b5cf6"],v:[[variant,price,Math.round(price*1.25)]]});
+  PHONES.unshift({name:name,brand:brand,specs:["New arrival","Shop stock"],c:["#23262a","#cdea45"],v:[[variant,price,Math.round(price*1.25)]]});
   var shifted={};Object.keys(selVariant).forEach(function(k){shifted[+k+1]=selVariant[k];});
   selVariant=shifted;selVariant[0]=0;
   fBrand="All";fBudget="All";fSearch="";document.getElementById("search").value="";
@@ -959,8 +1224,139 @@ document.getElementById("panelCsvBtn").onclick=function(){
 };
 
 /* ---------- init ---------- */
-renderChips();renderPhones();renderAccessories();renderSecondHand();
-renderTenures();calcEmi();calcExchange();renderIssues();renderSlots();renderBill();
+function skeletonHTML(n,cls){
+  var out="";
+  for(var i=0;i<n;i++)out+='<div class="'+cls+' skel" aria-hidden="true"><div class="sk sk-tag"></div><div class="sk sk-phone"></div><div class="sk sk-line w70"></div><div class="sk sk-line w45"></div><div class="sk sk-line w55"></div><div class="sk sk-btn"></div></div>';
+  return out;
+}
+document.getElementById("phoneGrid").innerHTML=skeletonHTML(8,"card");
+document.getElementById("accGrid").innerHTML=skeletonHTML(4,"acc");
+document.getElementById("shGrid").innerHTML=skeletonHTML(4,"card");
+renderChips();renderTenures();renderIssues();renderSlots();
+setTimeout(function(){
+  renderPhones();renderAccessories();renderSecondHand();
+  calcEmi();calcExchange();renderBill();
+  document.body.classList.add("ready");
+},REDUCED?0:420);
+</script>
+
+<script>
+(function(){
+  var LEGAL={
+  privacy:{title:"Privacy Policy",html:
+    "<div><h3>Who we are</h3><p><span class='ph'>[Registered business name]</span>, <span class='ph'>[Shop No., Main Market Road, Near Bus Stand]</span>, Gurdaspur, Punjab 143521. Call/WhatsApp: <a href='tel:+919876625388'>98766 25388</a>. Email: <span class='ph'>[business email]</span>.</p></div>"
+    +"<div><h3>What we collect</h3><ul><li>Details you share on WhatsApp or in the repair form — name, mobile number, phone model and issue — only when you choose to send them.</li><li>Documents needed for EMI or exchange (such as Aadhaar/PAN) are collected at the shop or by the finance company, not stored on this website.</li><li>This demo website itself stores no personal data and sets no tracking cookies.</li></ul></div>"
+    +"<div><h3>How we use it</h3><ul><li>To reply to your enquiry, confirm stock/price, book repairs and complete your order.</li><li>To share required details with an EMI finance company only with your consent, for your loan application.</li><li>We do not sell your personal data. Marketing messages are sent only if you opt in, and you can opt out anytime on WhatsApp.</li></ul></div>"
+    +"<div><h3>Cookies</h3><p>Essential cookies, if any, keep the site working. Analytics or marketing cookies on the live site will run only after you accept them in the cookie banner; declining does not block any feature.</p></div>"
+    +"<div><h3>Your rights</h3><p>You may ask us to access, correct or delete the personal data you shared, by WhatsApp or email. Grievance Officer: <span class='ph'>[Name]</span>, <a href='tel:+919876625388'>98766 25388</a>, <span class='ph'>[grievance email]</span> — complaints acknowledged within 48 hours, resolved within 30 days.</p></div>"},
+  terms:{title:"Terms & Conditions",html:
+    "<div><h3>Demo prices & stock</h3><p>Prices, offers, countdown and reviews on this demo website are sample data. The final price, stock and offer are confirmed by the shop on WhatsApp or at the counter before any payment. A model shown here is not a guarantee of availability.</p></div>"
+    +"<div><h3>No hidden charges</h3><p>The bill total shown on this website is the amount you are asked to pay here. If GST, an EMI processing fee, interest or any other charge applies, it is disclosed and confirmed with you before payment — never added afterwards.</p></div>"
+    +"<div><h3>EMI & finance</h3><p>EMI is provided by third-party finance companies and is subject to their eligibility check and approval. Zero down payment and no-cost EMI apply only on select models/schemes confirmed by the shop.</p></div>"
+    +"<div><h3>Exchange & second-hand</h3><p>Exchange values on this website are estimates; the final value is fixed after physical checking of your old phone. Second-hand phone condition, battery health and shop warranty are confirmed on your bill at purchase.</p></div>"
+    +"<div><h3>Repairs</h3><p>Repair prices are estimate ranges. The exact quote is confirmed after diagnosis, and no work beyond the approved estimate is done without your confirmation.</p></div>"
+    +"<div><h3>Orders</h3><p>An order is confirmed only when the shop confirms stock and final price on WhatsApp. A UPI token advance, if taken, is adjusted in your final bill.</p></div>"},
+  refund:{title:"Refund & Cancellation",html:
+    "<div><h3>Token advance</h3><p>If you paid a UPI token advance and the phone is unavailable, or you cancel before pickup/dispatch, the advance is refunded in full to the same UPI account within <span class='ph'>[3–5 business days — to be confirmed by owner]</span>.</p></div>"
+    +"<div><h3>Phones & accessories</h3><p>Sealed-box defects are handled under the brand's warranty/service policy. <span class='ph'>[Owner to confirm: exchange window for unopened accessories, if any.]</span> Opened/used products, physical or water damage, and EMI-financed purchases follow the finance company's and brand's policies, explained before billing.</p></div>"
+    +"<div><h3>Repairs</h3><p>If a repair cannot be completed, any advance taken for that repair is refunded. Repair warranty, if offered, covers the repaired part/function only and is written on your bill.</p></div>"
+    +"<div><h3>How to request</h3><p>WhatsApp <a href='tel:+919876625388'>98766 25388</a> with your bill/advance screenshot. Grievance Officer: <span class='ph'>[Name]</span>, <span class='ph'>[grievance email]</span> — acknowledged within 48 hours, resolved within 30 days.</p></div>"}
+  };
+  var lastFocus=null;
+  function openLegal(key){
+    var item=LEGAL[key]||LEGAL.privacy;
+    document.getElementById("legalTitle").textContent=item.title;
+    document.getElementById("legalBody").innerHTML=item.html;
+    lastFocus=document.activeElement;
+    document.getElementById("legalOverlay").classList.add("show");
+    var x=document.querySelector("#legalOverlay .close-x");if(x)x.focus();
+  }
+  document.querySelectorAll("[data-legal]").forEach(function(el){
+    el.addEventListener("click",function(){openLegal(el.dataset.legal);});
+  });
+  document.getElementById("legalOverlay").addEventListener("click",function(e){
+    if((e.target===this||e.target.closest("[data-close]"))&&lastFocus&&lastFocus.focus)lastFocus.focus();
+  });
+  var banner=document.getElementById("cookieBanner");
+  function hideCookie(){banner.classList.remove("show");banner.hidden=true;}
+  document.getElementById("cookieAccept").onclick=function(){hideCookie();toast("Thanks — cookie preference noted for this visit.");};
+  document.getElementById("cookieDecline").onclick=function(){hideCookie();toast("No problem — only essential cookies, if any, will be used.");};
+  setTimeout(function(){banner.hidden=false;requestAnimationFrame(function(){banner.classList.add("show");});},900);
+  document.getElementById("yearNow").textContent=new Date().getFullYear();
+})();
+</script>
+
+<script>
+(function(){
+  /* sliding pill behind active chip in each chip row */
+  function placeGlider(row){
+    var on=row.querySelector(".chip.on");
+    var g=row.querySelector(".chip-glider");
+    if(!on){if(g)g.remove();return;}
+    if(!g){g=document.createElement("span");g.className="chip-glider";g.setAttribute("aria-hidden","true");row.insertBefore(g,row.firstChild);}
+    g.style.width=on.offsetWidth+"px";
+    g.style.height=on.offsetHeight+"px";
+    g.style.transform="translate("+on.offsetLeft+"px,"+on.offsetTop+"px)";
+  }
+  function placeAll(){document.querySelectorAll(".chips,.tenures,.slotchips").forEach(placeGlider);}
+  var mo=new MutationObserver(function(){requestAnimationFrame(placeAll);});
+  document.querySelectorAll(".chips,.tenures,.slotchips").forEach(function(r){
+    mo.observe(r,{childList:true,subtree:true,attributes:true,attributeFilter:["class"]});});
+  window.addEventListener("resize",placeAll);
+  window.addEventListener("load",placeAll);
+  placeAll();setTimeout(placeAll,60);
+
+  /* ripple + tiny haptic on tap */
+  document.addEventListener("pointerdown",function(e){
+    var el=e.target.closest("button,.btn,.orderbtn");
+    if(!el||REDUCED)return;
+    if(navigator.vibrate)navigator.vibrate(6);
+    var r=el.getBoundingClientRect(),d=Math.max(r.width,r.height);
+    var s=document.createElement("span");s.className="ripple";
+    s.style.width=s.style.height=d+"px";
+    s.style.left=(e.clientX-r.left-d/2)+"px";s.style.top=(e.clientY-r.top-d/2)+"px";
+    el.appendChild(s);setTimeout(function(){s.remove();},520);
+  },{passive:true});
+
+  /* progress state on order / book actions, then the real action */
+  function working(el,label,done){
+    if(el.classList.contains("is-working"))return;
+    var original=el.innerHTML;
+    el.classList.add("is-working");
+    el.innerHTML=label+'<span class="btn-progress"></span>';
+    requestAnimationFrame(function(){requestAnimationFrame(function(){
+      var bar=el.querySelector(".btn-progress");if(bar)bar.style.width="100%";});});
+    setTimeout(function(){
+      el.classList.remove("is-working");el.innerHTML=original;done();
+    },REDUCED?0:480);
+  }
+  document.addEventListener("click",function(e){
+    var link=e.target.closest("a.orderbtn");
+    if(link){
+      e.preventDefault();
+      working(link,"Opening WhatsApp…",function(){window.open(link.href,"_blank");});
+      return;
+    }
+    var btn=e.target.closest("#billWhats,#stickyWhats,#repWhats,#exWhats");
+    if(btn&&!btn.dataset.bypass){
+      if((btn.id==="billWhats"||btn.id==="stickyWhats")&&!Object.keys(cart).length)return;
+      if(btn.id==="repWhats"&&(!document.getElementById("repModel").value.trim()||!document.getElementById("repConsent").checked))return;
+      e.preventDefault();e.stopPropagation();
+      working(btn,btn.id==="repWhats"?"Booking your slot…":"Opening WhatsApp…",function(){
+        btn.dataset.bypass="1";btn.click();delete btn.dataset.bypass;
+      });
+      return;
+    }
+    var add=e.target.closest(".addbtn");
+    if(add&&!add.classList.contains("is-working")){
+      var original=add.innerHTML;
+      add.classList.add("is-working");
+      add.innerHTML='Added to bill ✓<span class="btn-progress"></span>';
+      requestAnimationFrame(function(){var b=add.querySelector(".btn-progress");if(b)b.style.width="100%";});
+      setTimeout(function(){if(document.body.contains(add)){add.classList.remove("is-working");add.innerHTML=original;}},900);
+    }
+  },true);
+})();
 </script>
 </body>
 </html>
